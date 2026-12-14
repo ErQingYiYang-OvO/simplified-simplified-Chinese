@@ -37,7 +37,8 @@ def build():
     font = TTFont(BASE, recalcBBoxes=False, recalcTimestamp=False)
     top = font['CFF '].cff.topDictIndex[0]
     originals = font.getGlyphSet()
-    expected, bounds = [], {}
+    expected, bounds = {}, {}
+    best_cmap = font.getBestCmap()
     for record in records:
         if record.get('status') != '用户确认':
             continue
@@ -45,10 +46,14 @@ def build():
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         if digest != record['approved_svg_sha256'] or (ROOT / record['outline']).read_bytes() != path.read_bytes():
             raise ValueError('Approved SVG provenance mismatch: ' + record['id'])
-        name = font.getBestCmap()[ord(record['original'])]
-        if name in expected:
-            raise ValueError('Duplicate approved character')
+        name = best_cmap[ord(record['original'])]
         outline = Outline(path)
+        # Some Unicode aliases share one CFF charstring in Source Han Sans.
+        drawing = [(p.get('id'), p.get('d')) for p in outline.paths]
+        if name in expected:
+            if drawing != expected[name]:
+                raise ValueError('Conflicting approved outlines for ' + name)
+            continue
         old = top.CharStrings[name]
         pen = T2CharStringPen(font['hmtx'][name][0], originals, roundTolerance=0)
         outline.draw(pen)
@@ -58,7 +63,7 @@ def build():
         outline.draw(box)
         bounds[name] = box.bounds
         font['hmtx'][name] = (font['hmtx'][name][0], round(box.bounds[0]))
-        expected.append(name)
+        expected[name] = drawing
     names = {1:'ZaiJian Sans',2:'Regular',3:'0.002;ZJ;ZaiJianSans-Regular',4:'ZaiJian Sans',6:'ZaiJianSans-Regular',16:'ZaiJian Sans',17:'Regular'}
     for record in font['name'].names:
         if record.nameID in names:
