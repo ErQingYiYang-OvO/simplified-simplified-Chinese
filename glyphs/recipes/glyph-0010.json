@@ -1,10 +1,10 @@
 {
   "glyph_id": "glyph-0010",
   "original": "性",
-  "revision": 1,
+  "revision": 2,
   "status": "用户确认",
-  "outline_authority": "glyphs/versions/glyph-0010/v1-approved/user-confirmed.svg",
-  "sha256": "19205dfebac82c75d8874123aa2eda49fd9c58059bc1124cd754f7eb179c2275",
+  "outline_authority": "glyphs/versions/glyph-0010/v2-approved/user-confirmed.svg",
+  "sha256": "dddfce206a2abd0535c2a7f7f70e5d652335da32ba5d0b0bd4f729ea338b50ae",
   "coordinate_system": "1000 UPM; baseline at SVG y=880",
   "width": 1000,
   "source_font": "sources/09_SourceHanSansSC/OTF/SimplifiedChinese/SourceHanSansSC-Regular.otf",
@@ -15,7 +15,8 @@
       0,
       1,
       2
-    ]
+    ],
+    "adjustment": "调整竖心旁的两点和竖画。"
   },
   "right": {
     "character": "从",
@@ -24,7 +25,11 @@
     "contour_indices": [
       1
     ],
-    "translate_x": 10
+    "adjustment": "将右侧的“人”向左收拢，舒展撇捺。"
   },
-  "note": "用户批准第一版；正式轮廓直接采用批准SVG。"
+  "note": "调整竖心旁的两点和竖画。将右侧的“人”向左收拢，舒展撇捺。正式轮廓直接采用用户确认的 SVG。",
+  "component_ids": [
+    "cmp-0022",
+    "cmp-0023"
+  ]
 }

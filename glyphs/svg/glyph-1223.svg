@@ -2,11 +2,9 @@
 <!-- Generator: Adobe Illustrator 30.8.1, SVG Export Plug-In . SVG Version: 9.03 Build 0)  -->
 <svg version="1.1" id="&#x56FE;&#x5C42;_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
 	 y="0px" viewBox="0 0 1000 1000" style="enable-background:new 0 0 1000 1000;" xml:space="preserve">
-<g transform="translate(0 880) scale(1 -1)">
-	<path style="fill:#202720;" d="M81,562l-43-54c57-28,125-72,157-105l45,60C206,495,137,537,81,562z M58-27l68-40
-		c43,92,94,215,131,320l-60,39C156,180,99,50,58-27z M357,311v80h179v-80H357z M357,444v78h179v-78H357z M929,9v793H668v-68h194V10
-		c0-15-5-19-18-20c-12,0-54,0-100,2c10-20,19-54,22-73c63,0,104,2,130,14S929-31,929,9z M481,837h-68V727H276v-2
-		c-33,34-98,77-152,104l-44-53c55-30,122-77,153-112l43,56v-58h137v-84H296V255h117v-84H257v-66h156V-80h68v185h145v66H481v84h118
-		v323H481v84h141v65H481V837z"/>
+<g id="u2F90F" transform="translate(0 880) scale(1 -1)">
+	<path d="M357,311v80h179v-80H357z M357,444v78h179v-78H357z M929,9v793H668v-68h194V10c0-15-5-19-18-20c-12,0-54,0-100,2
+		c10-20,19-54,22-73c63,0,104,2,130,14S929-31,929,9z M481,837h-68V727H276v-2v-5v-58h137v-84H296V255h117v-84H257v-66h156V-80h68
+		v185h145v66H481v84h118v323H481v84h141v65H481V837z M113-45h76v831h-76V-45z"/>
 </g>
 </svg>

@@ -2,6 +2,12 @@
 
 以现行简体字为基础进一步简化字形，采用思源黑体的笔画与排版风格。简中版是字体底板；简中版与日文版共同提供部件。第一阶段只开展 Regular 字重设计。
 
+## 当前版本
+
+截至 2026-12-16，字典收录 8,197 个字形，部件目录收录 23 个部件。[下载再简黑体 Regular](releases/ZaiJianSans-Regular.otf)。
+
+本次收录「隹」部第二版，共 636 字、663 处，其中新增 471 字，更新 165 字。长竖下段兼作方框左边，框高约为竖长的四分之三。下载项目后可打开 [隹部定稿对照页](reports/zhui_review_v2.html)，切换入库前字形和第一版进行比较。
+
 ## 打开字典
 
 双击 `start_dictionary.cmd`，浏览器会打开本机字典。需要 Python 3.10 或更新版本，无需安装其他库。关闭启动窗口即可停止服务。
@@ -62,7 +68,7 @@ python -B -m unittest discover -s tests -v
 
 用户于 2026-09-27 明确：今后制作与调整阶段只交付 Illustrator 导出的 SVG 草稿，放在 `glyphs/ai/drafts/`。用户确认满意后，才将该轮廓写入字体、正式字形目录、部件目录和字典。未经确认的草稿不覆盖已入库的 SVG、AI、SFD 或测试字体。
 
-“能”的第四版经用户手动微调并明确确认后已入库。最终轮廓以 `glyphs/versions/glyph-0001/v4-approved/user-confirmed.svg` 为准，不再强制套用第三版的尺寸和间距参数。
+当前定稿以 `glyphs/index.json` 中各条目的 `approved_source` 为准。旧版本保存在 `glyphs/versions/` 中。
 
 详见 `data/README.md`。未来由制作流程编辑目录文件，GUI 只负责读目录。每次入库后执行目录检查，再在 GUI 点击“刷新目录”。所有路径相对项目根目录填写。
 
@@ -72,7 +78,9 @@ python -B -m unittest discover -s tests -v
 
 2026-09-27 按用户要求，源字体以外的旧内容全部删除，包括旧 OTF、SFD、手写照片、样张、字典数据和工具代码。本项目从空目录开始，未沿用旧字形或旧条目。仅保留并重新记录五种造字法名称：意字、简字、拼字、俗字、借字。
 
-当前已有十个字形：“能”“是”“性”为意字，“等”“有”为俗字，“意”“微”“算”“数”“得”为借字。目录中有 19 个部件、10 个字形、10 个字典条目。
+### 首批十字的历史记录
+
+首批十字中，“能”“是”“性”为意字，“等”“有”为俗字，“意”“微”“算”“数”“得”为借字。当时目录中有 19 个部件、10 个字形、10 个字典条目。
 
 “性”为左右结构，左竖心旁右人，思路为“性，人心也”。竖心旁来自原字“性”，右侧“人”来自“从”的右部；第一版获批准并入库，依据为 `glyphs/versions/glyph-0010/v1-approved/user-confirmed.svg`。
 
@@ -80,4 +88,6 @@ python -B -m unittest discover -s tests -v
 
 “能”采用上下结构，第四版由用户手动微调后确认；“是”以长竖与“也”的横折钩相交，第二版由用户手动微调后确认；“意”借用源字体“义”；“等”采用横画、左短竖和右直长竖，右侧不带弯钩。“微”“算”“数”由用户明确授权直接入库，分别原样借用简中字体“匕”、已确认的新字形“等”、日文字体“ス”。“有”也经用户授权直接入库，原样使用简中字形“友”，造字法为俗字，来源为用户提供的2025年秋季线性代数B课堂书写习惯。各字保持原有编码，来源字形也保持不变。正式 SVG、AI、SFD、轮廓来源记录及确认版样张均已保存，用户提供的手写参考已归档，草稿保留在版本目录中。
 
-确认版字体为 `releases/ZaiJianSans-Regular.otf`；仅“能”“是”“意”“等”“微”“算”“数”“有”“得”“性”的轮廓被替换，原版编码、全部字宽、度量和主要排版表已通过保留检查。当前审计记录为 `releases/approved-font-audit.json`，`releases/neng-0001-audit.json` 保留第一字阶段的历史审计。使用 `font_tools/build_approved.py` 从原版字体与所有确认轮廓重建发行字体（需要 fontTools）；`font_tools/approved_proof.py` 渲染“是”的实际字体样张（需要 Pillow）。`build/` 内的旧测试字体保留作历史对照，不是当前发行版本。
+## 重建与校验
+
+使用 `font_tools/build_approved.py` 从原版字体和所有确认轮廓重建 `releases/ZaiJianSans-Regular.otf`（需要 fontTools）。编码、字宽、度量和主要排版表的校验结果保存在 `releases/approved-font-audit.json`。`releases/neng-0001-audit.json` 保留第一字阶段的历史审计。`font_tools/approved_proof.py` 可渲染“是”的实际字体样张（需要 Pillow）。

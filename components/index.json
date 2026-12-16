@@ -192,6 +192,46 @@
       "outline": "components/svg/cmp-0019.svg",
       "status": "用户确认",
       "approved_svg_sha256": "19205dfebac82c75d8874123aa2eda49fd9c58059bc1124cd754f7eb179c2275"
+    },
+    {
+      "id": "cmp-0020",
+      "name": "能·字头（第5版）",
+      "source": "Source Han Sans SC / Regular / cmp-0004 / 参照思源黑体“台”的上部修顺撇折和右斜笔。",
+      "derived_from": "cmp-0004",
+      "outline": "components/svg/cmp-0020.svg",
+      "revision": 5,
+      "status": "用户确认",
+      "approved_svg_sha256": "756d78dd35919d24cec5242e72717fcf718b0d729d65b430d5c906b78544d474"
+    },
+    {
+      "id": "cmp-0021",
+      "name": "力·字底（第5版）",
+      "source": "Source Han Sans SC / Regular / cmp-0005 / 参照“另”“务”的力字底调整撇和横折钩。",
+      "derived_from": "cmp-0005",
+      "outline": "components/svg/cmp-0021.svg",
+      "revision": 5,
+      "status": "用户确认",
+      "approved_svg_sha256": "756d78dd35919d24cec5242e72717fcf718b0d729d65b430d5c906b78544d474"
+    },
+    {
+      "id": "cmp-0022",
+      "name": "性·竖心旁（第2版）",
+      "source": "Source Han Sans SC / Regular / cmp-0018 / 调整竖心旁的两点和竖画。",
+      "derived_from": "cmp-0018",
+      "outline": "components/svg/cmp-0022.svg",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "dddfce206a2abd0535c2a7f7f70e5d652335da32ba5d0b0bd4f729ea338b50ae"
+    },
+    {
+      "id": "cmp-0023",
+      "name": "性·人字右部（第2版）",
+      "source": "Source Han Sans SC / Regular / cmp-0019 / 将右侧的“人”向左收拢，舒展撇捺。",
+      "derived_from": "cmp-0019",
+      "outline": "components/svg/cmp-0023.svg",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "dddfce206a2abd0535c2a7f7f70e5d652335da32ba5d0b0bd4f729ea338b50ae"
     }
   ]
 }

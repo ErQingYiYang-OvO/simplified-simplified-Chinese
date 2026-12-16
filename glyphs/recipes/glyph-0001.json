@@ -1,11 +1,15 @@
 {
   "glyph_id": "glyph-0001",
   "original": "能",
-  "revision": 4,
+  "revision": 5,
   "status": "用户确认",
-  "outline_authority": "glyphs/versions/glyph-0001/v4-approved/user-confirmed.svg",
-  "sha256": "6b1ff132f0b739c5787faa393e4acd89ec90723c15e599af970fbaaf1b59bd12",
+  "outline_authority": "glyphs/versions/glyph-0001/v5-approved/user-confirmed.svg",
+  "sha256": "756d78dd35919d24cec5242e72717fcf718b0d729d65b430d5c906b78544d474",
   "coordinate_system": "1000 UPM; baseline at SVG y=880",
   "width": 1000,
-  "note": "直接使用用户手动调整并确认的 SVG，不运行旧版本部件拼装。"
+  "note": "参照思源黑体“台”的上部修顺撇折和右斜笔。参照“另”“务”的力字底调整撇和横折钩。正式轮廓直接采用用户确认的 SVG。",
+  "component_ids": [
+    "cmp-0020",
+    "cmp-0021"
+  ]
 }

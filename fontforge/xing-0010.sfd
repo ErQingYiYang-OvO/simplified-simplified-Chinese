@@ -1,10 +1,10 @@
 SplineFontDB: 3.2
 FontName: ZaiJianXingApproved-Regular
 FullName: ZaiJian Xing Approved Regular
-FamilyName: ZaiJian Xing Approved Regular
+FamilyName: ZaiJian Xing Approved
 Weight: Regular
 Copyright: Copyright (c) 2026, lenovo
-UComments: "2026-9-27: Created with FontForge (http://fontforge.org)"
+UComments: "2026-12-14: Created with FontForge (http://fontforge.org)"
 Version: 001.000
 ItalicAngle: 0
 UnderlinePosition: -100
@@ -15,12 +15,12 @@ InvalidEm: 0
 LayerCount: 2
 Layer: 0 0 "Back" 1
 Layer: 1 0 "Fore" 0
-XUID: [1021 58 -1224232725 32104]
+XUID: [1021 234 1517125235 13388]
 OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
-CreationTime: 1790511977
-ModificationTime: 1790511977
+CreationTime: 1797250339
+ModificationTime: 1797250339
 OS2TypoAscent: 0
 OS2TypoAOffset: 1
 OS2TypoDescent: 0
@@ -51,30 +51,30 @@ Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-247 840 m 1
- 247 -79 l 1
- 172 -79 l 1
- 172 840 l 1
- 247 840 l 1
+245 840 m 1
+ 245 -79 l 1
+ 169 -79 l 1
+ 169 840 l 1
+ 245 840 l 1
 137 642 m 1
- 131 560 113 446 88 372 c 1
- 29 392 l 1
- 55 459 73 569 80 650 c 1
+ 131 559 113 443 87 369 c 1
+ 27 390 l 1
+ 54 457 72 568 79 650 c 1
  137 642 l 1
-307 679 m 1
- 337 625 368 554 379 512 c 1
- 323 483 l 1
- 312 528 283 601 254 656 c 1
- 307 679 l 1
-737 815 m 1
- 729 697 719 588 704 488 c 1
- 738 320 816 105 969 0 c 1
- 952 -14 926 -46 913 -68 c 1
- 791 28 717 187 673 333 c 1
- 630 164 563 28 453 -75 c 1
- 440 -62 402 -35 381 -23 c 1
- 581 144 634 434 656 819 c 1
- 737 815 l 1
+311 680 m 1
+ 344 626 379 553 393 509 c 1
+ 335 479 l 1
+ 322 525 289 600 257 656 c 1
+ 311 680 l 1
+690 822 m 1
+ 687 731 682 637 672 545 c 1
+ 704 378 779 113 972 -10 c 1
+ 950 -26 926 -52 913 -72 c 1
+ 777 23 694 194 648 364 c 1
+ 609 184 529 29 360 -78 c 1
+ 347 -59 321 -32 300 -18 c 1
+ 585 154 601 480 610 825 c 1
+ 690 822 l 1
 EndSplineSet
 Validated: 1
 EndChar
