@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>再简黑体 · 阅读设置</title>
+<link rel="stylesheet" href="popup.css">
+<body>
+<header><img src="icon48.png" width="34" height="34" alt=""><h1>再简黑体</h1><span>网页阅读</span></header>
+<main>
+  <section>
+    <div class="caption">字形对照 <span>9,491 字</span></div>
+    <div class="sample"><small>原字</small><span>我 的 家 和 舞</span></div>
+    <div class="sample new"><small>再简</small><span>我 的 家 和 舞</span></div>
+  </section>
+  <label>启用再简黑体<input id="enabled" type="checkbox" role="switch" disabled></label>
+  <label><span>在此网站使用<small id="host"></small></span><input id="site" type="checkbox" role="switch" disabled></label>
+  <label><span>统一汉字字体<small>未改的汉字也用同款黑体</small></span><input id="unifyHan" type="checkbox" role="switch" disabled></label>
+  <p id="status" role="status">正在检查当前页面…</p>
+</main>
+<footer>只改变显示，复制和搜索保留原字。</footer>
+<script src="popup.js"></script>
+</body>
+</html>

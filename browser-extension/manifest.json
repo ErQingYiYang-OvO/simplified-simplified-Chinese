@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "再简黑体 · 网页阅读",
+  "version": "1.1.0",
+  "description": "用再简黑体显示网页中的字典收录字，可按网站暂停。仅改变显示，复制和搜索仍用原字。",
+  "icons": {"16":"icon16.png","32":"icon32.png","48":"icon48.png","128":"icon128.png"},
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_title": "再简黑体 · 阅读设置",
+    "default_popup": "popup.html",
+    "default_icon": {"16":"icon16.png","32":"icon32.png"}
+  },
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "js": ["reader.js"],
+    "run_at": "document_start"
+  }],
+  "web_accessible_resources": [{
+    "resources": ["zaijian.woff"],
+    "matches": ["http://*/*", "https://*/*"]
+  }]
+}
