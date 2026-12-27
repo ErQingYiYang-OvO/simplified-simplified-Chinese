@@ -1,3 +1,4 @@
+import hashlib
 import json
 import tempfile
 import threading
@@ -7,6 +8,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from http.server import ThreadingHTTPServer
 
+from font_tools.verify import check_catalog
 from gui import Viewer
 from library import CatalogError, Library
 
@@ -69,6 +71,34 @@ class LibraryTests(unittest.TestCase):
         self.write('data/dictionary.json', document)
         with self.assertRaises(CatalogError):
             self.library.validate()
+
+    def test_approved_sources_and_moved_editing_files(self):
+        source = 'glyphs/versions/glyph-1/v1-approved/user-confirmed.svg'
+        project = 'design/editing/glyph-1/glyph-1.ai'
+        preview = self.root / 'glyphs/svg/glyph-1.svg'
+        for file in (source, project):
+            (self.root / file).parent.mkdir(parents=True, exist_ok=True)
+        (self.root / source).write_bytes(preview.read_bytes())
+        (self.root / project).touch()
+        for path in ('glyphs/index.json', 'data/dictionary.json'):
+            doc = self.library.document(path)
+            row = doc['entries'][0]
+            row.update(status='用户确认', revision=1,
+                       approved_svg_sha256=hashlib.sha256(preview.read_bytes()).hexdigest())
+            if path == 'glyphs/index.json':
+                row.update(approved_source=source, ai_file=project)
+            self.write(path, doc)
+        self.assertEqual(check_catalog(self.root)['glyphs'], 1)
+        (self.root / project).unlink()
+        with self.assertRaises(FileNotFoundError):
+            check_catalog(self.root)
+        (self.root / project).touch()
+        preview.write_bytes(b'<svg/>')
+        with self.assertRaisesRegex(ValueError, 'approved SVG'):
+            check_catalog(self.root)
+        (self.root / source).write_bytes(preview.read_bytes())
+        with self.assertRaisesRegex(ValueError, 'approved SVG'):
+            check_catalog(self.root)
 
     def test_http_preview_and_write_rejection_without_changes(self):
         class TestViewer(Viewer):

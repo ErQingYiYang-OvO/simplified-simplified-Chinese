@@ -1,6 +1,7 @@
 """Rebuild the base font using every registered user-approved SVG."""
 import hashlib
 import json
+import io
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from fontTools.ttLib import TTFont
@@ -32,7 +33,9 @@ class Outline:
             parse_path(path.get('d'), target)
 
 
-def build():
+def build(output_dir=None):
+    output_dir = Path(output_dir) if output_dir is not None else ROOT / "releases"
+    output_dir.mkdir(parents=True, exist_ok=True)
     records = json.loads((ROOT / 'glyphs/index.json').read_text(encoding='utf-8'))['entries']
     font = TTFont(BASE, recalcBBoxes=False, recalcTimestamp=False)
     top = font['CFF '].cff.topDictIndex[0]
@@ -65,7 +68,7 @@ def build():
         font['hmtx'][name] = (font['hmtx'][name][0], round(box.bounds[0]))
         expected[name] = drawing
     # Keep the derivative's version separate from the Source Han Sans version.
-    revision = 1.000
+    revision = 1.001
     font['head'].fontRevision = top.CIDFontVersion = revision
     names = {1:'ZaiJian Sans',2:'Regular',3:f'{revision:.3f};ZJ;ZaiJianSans-Regular',4:'ZaiJian Sans',5:f'Version {revision:.3f}',6:'ZaiJianSans-Regular',16:'ZaiJian Sans',17:'Regular'}
     for record in font['name'].names:
@@ -78,9 +81,9 @@ def build():
     cmap = DefaultTable('cmap')
     cmap.data = font.reader['cmap']
     font['cmap'] = cmap
-    candidate_path = ROOT / 'build/approved-candidate.otf'
-    font.save(candidate_path)
-    candidate, clean = TTFont(candidate_path), TTFont(BASE)
+    buffer = io.BytesIO()
+    font.save(buffer)
+    candidate, clean = TTFont(buffer), TTFont(BASE)
     preserved = ('cmap','hhea','vhea','OS/2','GDEF','GPOS','GSUB','VORG','vmtx')
     checks = {tag: clean.getTableData(tag)==candidate.getTableData(tag) for tag in preserved}
     checks['all_advance_widths'] = all(clean['hmtx'][n][0]==candidate['hmtx'][n][0] for n in clean.getGlyphOrder())
@@ -100,12 +103,15 @@ def build():
         checks['approved_bounds_match'] &= all(abs(a-b)<0.02 for a,b in zip(expected_box,box.bounds))
     if not all(checks.values()):
         raise RuntimeError(checks)
-    output = ROOT / 'releases/ZaiJianSans-Regular.otf'
-    output.write_bytes(candidate_path.read_bytes())
+    output = output_dir / 'ZaiJianSans-Regular.otf'
+    output.write_bytes(buffer.getvalue())
     audit = {'checks':checks,'modified_charstrings':modified,'approved_bounds':bounds,'font_sha256':hashlib.sha256(output.read_bytes()).hexdigest(),'review_status':'user_confirmed'}
-    (ROOT / 'releases/approved-font-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print(json.dumps(audit,ensure_ascii=False))
+    (output_dir / 'approved-font-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    candidate.close()
+    clean.close()
+    font.close()
+    return audit
 
 
 if __name__ == '__main__':
-    build()
+    print(json.dumps(build(),ensure_ascii=False))

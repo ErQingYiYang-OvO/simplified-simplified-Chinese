@@ -1,16 +1,27 @@
-# 字体制作工具
+# 字体构建与验证
 
-这里保存源字形提取、部件拼装、原版字体重建及排版审计工具，均为重置后新建。
+在项目根目录运行命令。字典查询和目录检查只用 Python 标准库。构建需要 fontTools，扩展打包还需要 Pillow。已验证的环境为 Python 3.13、fontTools 4.61.0 和 Pillow 12.0.0。
 
-制作阶段以干净的简中源字体为底板，只替换指定字形，并检查字体名称、编码、字宽、行距及布局表。
+## 日常检查
 
-## 首字“能”的脚本
+```text
+python -B -m unittest discover -s tests
+python -B -m font_tools.verify
+python -B -m font_tools.verify --rebuild
+```
 
-- `neng_first_glyph.py extract`：使用 fontTools 提取原字左上轮廓和“力”。
-- `neng_compose.py`：通过 FontForge 主程序拼装上下结构，保存 SFD、donor OTF 和配方。
-- `neng_first_glyph.py finalize`：移植轮廓到干净原版，只替换“能”，保存测试字体及审计记录。
-- `neng_proof.py`：用实际字体生成单字图及新旧对照样张。
+第二条检查字典、部件、字形、修订号、确认状态、SVG 内容与校验值，并核对编辑工程路径。第三条在 `build/` 的临时目录中重建 OTF 和 WOFF，与现有发行文件按字节比对，同时比对审计数据。检查结束会清理本次临时目录，不覆盖发行文件。
 
-提取、重建、样张脚本使用本机 Python313（安装 fontTools 4.61.0、Pillow）；GUI 和目录查询仍无需额外库。字体拼装使用 `environment.json` 中 FontForge 主程序的 `-lang=py -script` 接口。此次发现独立 `ffpython.exe` 在该环境的 SVG 导入失败，不用它进行轮廓导入。
+## 已获确认的版本如何发布
 
-首字 SVG 统一采用 1000×1000 字框，字体坐标转换为 `translate(0 880) scale(1 -1)`。AI 工作文件由当前 SVG 在 Illustrator 中保存，SVG 与配方是当前第一版的轮廓依据。未来在 AI 中修改后应同步导出 SVG，并更新配方或将修改后的 SVG 指定为新轮廓依据。
+只有用户确认且定稿已经入库，才执行下面两条会写入发行目录的命令。
+
+```text
+python -B -m font_tools.build_approved
+python -B -m font_tools.build_web_extension
+```
+
+1. [桌面字体](build_approved.py)从原版思源黑体简中 Regular 载入全部已确认轮廓，检查码位、字宽、排版表和改动范围。通过后写入 `releases/ZaiJianSans-Regular.otf` 和 `releases/approved-font-audit.json`。
+2. [扩展](build_web_extension.py)核对 OTF 的审计值，按字典码位生成 `browser-extension/zaijian.woff`、图标、许可证副本，并将 ZIP 放入 `build/packages/`。
+
+桌面字体版本由构建脚本中的 `revision` 指定，扩展版本取自 `browser-extension/manifest.json`。发布前核对版本号，发布后执行上面的重建比对。不要将单字试验脚本用于发行。

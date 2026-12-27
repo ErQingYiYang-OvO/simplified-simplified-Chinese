@@ -3,8 +3,7 @@
 <svg version="1.1" id="&#x56FE;&#x5C42;_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
 	 y="0px" viewBox="0 0 1000 1000" style="enable-background:new 0 0 1000 1000;" xml:space="preserve">
 <g id="u7E0E" transform="translate(0 880) scale(1 -1)">
-	<path d="M836-5v407H365v-59h389V-5c0-12-5-15-18-15c-13-1-59-1-108,0c10-16,24-42,30-60c68,0,112,1,140,11C827-58,836-41,836-5z
-		 M914,529h-86v276H366V529h-85V378h70v89h490v-89h73V529z M440,529v94h145v-94H440z M655,675H440v67h312V529h-97V675z M113-45h76
-		v831h-76V-45z"/>
+	<path d="M813,20v382H342v-63h389V20c0-19-5-23-23-23c-23-1-90-1-143,2c11-18,22-62,25-79C759-82,813-74,813,20z M899,529h-86v276
+		H351V529h-85V378h70v89h490v-89h73V529z M425,529v94h145v-94H425z M640,675H425v67h312V529h-97V675z M116-45h73v831h-73V-45z"/>
 </g>
 </svg>
