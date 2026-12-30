@@ -68,7 +68,7 @@ def build(output_dir=None):
         font['hmtx'][name] = (font['hmtx'][name][0], round(box.bounds[0]))
         expected[name] = drawing
     # Keep the derivative's version separate from the Source Han Sans version.
-    revision = 1.001
+    revision = 1.006
     font['head'].fontRevision = top.CIDFontVersion = revision
     names = {1:'ZaiJian Sans',2:'Regular',3:f'{revision:.3f};ZJ;ZaiJianSans-Regular',4:'ZaiJian Sans',5:f'Version {revision:.3f}',6:'ZaiJianSans-Regular',16:'ZaiJian Sans',17:'Regular'}
     for record in font['name'].names:

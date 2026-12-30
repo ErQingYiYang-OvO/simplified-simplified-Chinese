@@ -1,7 +1,7 @@
 (() => {
   const siteKey = "paused:" + location.hostname;
   const attr = "data-zj-reader-face";
-  const family = "ZJReader9492";
+  const family = "ZJReader9541";
   const companion = "ZJReaderHan";
   const han = /[\u2e80-\u2fff\u322a\u328a\u3400-\u9fff\uf900-\ufaff\u{20000}-\u{323af}]/u;
   const skip = "script,style,noscript,template,code,pre,kbd,samp,textarea,input,select,option,svg,math,mjx-container,.katex,.MathJax,.MathJax_Display,.mathjax,.monaco-editor,.cm-editor,.CodeMirror,[role=textbox],[data-zj-ignore]";
@@ -36,7 +36,7 @@
       return;
     }
     const original = getComputedStyle(el).fontFamily;
-    if (!original || /^(?:"?ZJReader9492"?\s*,)/i.test(original)) return;
+    if (!original || /^(?:"?ZJReader9541"?\s*,)/i.test(original)) return;
     if (!faces.has(original)) {
       const index = faces.size;
       sheet.insertRule('[' + attr + '="' + index + '"] {font-family: "' + family +

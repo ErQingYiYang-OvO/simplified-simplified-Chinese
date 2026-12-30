@@ -4,11 +4,11 @@
 
 ## 当前版本
 
-再简黑体 Regular 1.001，字典收录 9,492 个条目，部件目录收录 23 个部件。[下载再简黑体 Regular](releases/ZaiJianSans-Regular.otf)。
+再简黑体 Regular 1.006，字典收录 9,541 个条目，部件目录收录 23 个部件。[下载再简黑体 Regular](releases/ZaiJianSans-Regular.otf)。
 
-本次新增简字「信」，左亻右讠。调整 3,422 个已有字形，其中窄「其」79 字、窄「且」104 字去掉中竖。独体和宽框保留中竖。[网页阅读扩展](browser-extension/README.md)已同步更新。
+新增 42 字，修订 15 字。「艮」系 51 字采用第三稿，横钩与竖提相接，捺与竖提分开。「将」系 5 字在「寸」上只留一撇。俗字「演」右部改为「㝉」，左侧保留一竖。
 
-字体菜单中显示为 **ZaiJian Sans**。可直接打开[本轮改字对照](proofs/1.001/review.html)，或查看[历次样张](proofs/README.md)和[更新记录](CHANGELOG.md)。
+字体菜单中显示为 **ZaiJian Sans**。可直接打开[高频字参考](design/inventories/frequency-3000.html)，或查看[历次样张](proofs/README.md)和[更新记录](CHANGELOG.md)。
 
 ## 打开字典
 
