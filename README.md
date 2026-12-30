@@ -4,9 +4,9 @@
 
 ## 当前版本
 
-再简黑体 Regular 1.006，字典收录 9,541 个条目，部件目录收录 23 个部件。[下载再简黑体 Regular](releases/ZaiJianSans-Regular.otf)。
+再简黑体 Regular 1.011，字典收录 9,549 个条目，部件目录收录 23 个部件。[下载再简黑体 Regular](releases/ZaiJianSans-Regular.otf)。
 
-新增 42 字，修订 15 字。「艮」系 51 字采用第三稿，横钩与竖提相接，捺与竖提分开。「将」系 5 字在「寸」上只留一撇。俗字「演」右部改为「㝉」，左侧保留一竖。
+新增两个借字。「那」借用日语片假名「ナ」取音，「哪」写作左口右ナ。两字保留原编码。
 
 字体菜单中显示为 **ZaiJian Sans**。可直接打开[高频字参考](design/inventories/frequency-3000.html)，或查看[历次样张](proofs/README.md)和[更新记录](CHANGELOG.md)。
 

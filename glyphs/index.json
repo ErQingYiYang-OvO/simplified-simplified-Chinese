@@ -114557,6 +114557,102 @@
       "revision": 1,
       "status": "用户确认",
       "approved_svg_sha256": "ec733d081b46d2ef0ab05d086e27005b26304ff293e0da7150150595eb0d5cb6"
+    },
+    {
+      "id": "glyph-9542",
+      "outline": "glyphs/svg/glyph-9542.svg",
+      "component_ids": [],
+      "font_file": "releases/ZaiJianSans-Regular.otf",
+      "structure": "完整采用日文版思源黑体 Regular 的「別」轮廓。",
+      "approved_source": "glyphs/versions/glyph-9542/v1-approved/user-confirmed.svg",
+      "original": "别",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "a310bee9c0348dfd5c481b920947a9ed7dbb6046f848bf02c64de9cfe1c637b2"
+    },
+    {
+      "id": "glyph-9543",
+      "outline": "glyphs/svg/glyph-9543.svg",
+      "component_ids": [],
+      "font_file": "releases/ZaiJianSans-Regular.otf",
+      "structure": "完整采用日文版思源黑体 Regular 的「実」轮廓。",
+      "approved_source": "glyphs/versions/glyph-9543/v1-approved/user-confirmed.svg",
+      "original": "实",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4cf443cafb37f5ddb9f92b6feb4e43177cd77157759dd21b9ad54a657ca458ce"
+    },
+    {
+      "id": "glyph-9544",
+      "outline": "glyphs/svg/glyph-9544.svg",
+      "component_ids": [],
+      "font_file": "releases/ZaiJianSans-Regular.otf",
+      "structure": "完整采用日文版思源黑体 Regular 的「図」轮廓。",
+      "approved_source": "glyphs/versions/glyph-9544/v1-approved/user-confirmed.svg",
+      "original": "图",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "d539a8236c7766460dd316718c4d689403b3446654529f2c36fc0e23e83481e3"
+    },
+    {
+      "id": "glyph-9545",
+      "outline": "glyphs/svg/glyph-9545.svg",
+      "component_ids": [],
+      "font_file": "releases/ZaiJianSans-Regular.otf",
+      "structure": "完整采用简中版思源黑体 Regular 的「戈」轮廓。",
+      "approved_source": "glyphs/versions/glyph-9545/v1-approved/user-confirmed.svg",
+      "original": "歌",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "b38ed5ea00d2f80b71a2f93a8fb581de2e75136aa8b6cd95957dbc5a98075da0"
+    },
+    {
+      "id": "glyph-9546",
+      "outline": "glyphs/svg/glyph-9546.svg",
+      "component_ids": [],
+      "font_file": "releases/ZaiJianSans-Regular.otf",
+      "structure": "完整采用简中版思源黑体 Regular 的「桔」轮廓。",
+      "approved_source": "glyphs/versions/glyph-9546/v1-approved/user-confirmed.svg",
+      "original": "橘",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4b988f72d3f9e12d3466cfdb97e78cac406aed4dc187c0807ec348b15e76824c"
+    },
+    {
+      "id": "glyph-9547",
+      "outline": "glyphs/svg/glyph-9547.svg",
+      "component_ids": [],
+      "font_file": "releases/ZaiJianSans-Regular.otf",
+      "structure": "完整采用简中版思源黑体 Regular 的「兰」轮廓。",
+      "approved_source": "glyphs/versions/glyph-9547/v1-approved/user-confirmed.svg",
+      "original": "蓝",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4ac35361f1e06790cc1ae3d5661faa40f00f0bd6ea7eb7043c0652e839b5a53b"
+    },
+    {
+      "id": "glyph-9548",
+      "outline": "glyphs/svg/glyph-9548.svg",
+      "component_ids": [],
+      "font_file": "releases/ZaiJianSans-Regular.otf",
+      "structure": "完整采用日文版思源黑体 Regular 的「ナ」轮廓。",
+      "approved_source": "glyphs/versions/glyph-9548/v1-approved/user-confirmed.svg",
+      "original": "那",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "186331c4bf572429f126f268241255a168e4618e7c77a0ea389c9d42227bddee"
+    },
+    {
+      "id": "glyph-9549",
+      "outline": "glyphs/svg/glyph-9549.svg",
+      "component_ids": [],
+      "font_file": "releases/ZaiJianSans-Regular.otf",
+      "structure": "左边沿用再简「啊」的口字旁，右边的「ナ」收短横画，撇向左下伸展。",
+      "approved_source": "glyphs/versions/glyph-9549/v1-approved/user-confirmed.svg",
+      "original": "哪",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "45e1cf9f91edbc4f2e40b2a31236c0889f5a28b6ae3f3565172f5495208a18d5"
     }
   ]
 }

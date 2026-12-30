@@ -95410,6 +95410,86 @@
       "revision": 1,
       "status": "用户确认",
       "approved_svg_sha256": "ec733d081b46d2ef0ab05d086e27005b26304ff293e0da7150150595eb0d5cb6"
+    },
+    {
+      "id": "entry-9542",
+      "glyph_id": "glyph-9542",
+      "method": "借字",
+      "idea": "借用日文汉字「別」的字形。",
+      "original": "别",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "a310bee9c0348dfd5c481b920947a9ed7dbb6046f848bf02c64de9cfe1c637b2"
+    },
+    {
+      "id": "entry-9543",
+      "glyph_id": "glyph-9543",
+      "method": "借字",
+      "idea": "借用日文汉字「実」的字形。",
+      "original": "实",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4cf443cafb37f5ddb9f92b6feb4e43177cd77157759dd21b9ad54a657ca458ce"
+    },
+    {
+      "id": "entry-9544",
+      "glyph_id": "glyph-9544",
+      "method": "借字",
+      "idea": "借用日文汉字「図」的字形。",
+      "original": "图",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "d539a8236c7766460dd316718c4d689403b3446654529f2c36fc0e23e83481e3"
+    },
+    {
+      "id": "entry-9545",
+      "glyph_id": "glyph-9545",
+      "method": "借字",
+      "idea": "借用同音字「戈」的字形。作者从初中起就用「戈」简写「歌」。",
+      "original": "歌",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "b38ed5ea00d2f80b71a2f93a8fb581de2e75136aa8b6cd95957dbc5a98075da0"
+    },
+    {
+      "id": "entry-9546",
+      "glyph_id": "glyph-9546",
+      "method": "俗字",
+      "idea": "沿用《第二次汉字简化方案（草案）》第一表的写法，将「橘」与「桔」合并。",
+      "original": "橘",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4b988f72d3f9e12d3466cfdb97e78cac406aed4dc187c0807ec348b15e76824c"
+    },
+    {
+      "id": "entry-9547",
+      "glyph_id": "glyph-9547",
+      "method": "俗字",
+      "idea": "参照《第二次汉字简化方案（草案）》第一表，将「蓝」与「兰」合并。",
+      "original": "蓝",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4ac35361f1e06790cc1ae3d5661faa40f00f0bd6ea7eb7043c0652e839b5a53b"
+    },
+    {
+      "id": "entry-9548",
+      "glyph_id": "glyph-9548",
+      "method": "借字",
+      "idea": "借用日语片假名「ナ」的字形，取其读音 na。",
+      "original": "那",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "186331c4bf572429f126f268241255a168e4618e7c77a0ea389c9d42227bddee"
+    },
+    {
+      "id": "entry-9549",
+      "glyph_id": "glyph-9549",
+      "method": "借字",
+      "idea": "左边保留口字旁，右边借用片假名「ナ」取音，与「那」对应。",
+      "original": "哪",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "45e1cf9f91edbc4f2e40b2a31236c0889f5a28b6ae3f3565172f5495208a18d5"
     }
   ]
 }
