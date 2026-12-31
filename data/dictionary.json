@@ -10635,11 +10635,11 @@
       "id": "entry-1064",
       "glyph_id": "glyph-1064",
       "method": "简字",
-      "idea": "在原字形中，将完整的月部件简化为横折钩。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。在原字形中，将完整的月部件简化为横折钩。",
       "original": "骴",
-      "revision": 1,
+      "revision": 2,
       "status": "用户确认",
-      "approved_svg_sha256": "794b0fa7bb334e2be635fd68fa40b3895fcf70484f172d66e9141e1414201c6a"
+      "approved_svg_sha256": "29ac53875cb4b65d75f10081b17db550f99ae7eb843356277e0c1bafc4125fc3"
     },
     {
       "id": "entry-1065",
@@ -38535,11 +38535,11 @@
       "id": "entry-3854",
       "glyph_id": "glyph-3854",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "嘫",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "01c24fbd58b58e3b59dd8a5f71f6f6d3bbf8d10df2a654289d84ed99b112b8fb"
+      "approved_svg_sha256": "12ac6d414120909d4ec2bbb32fba43ff3383e287acbf9810307ecdf3938a7850"
     },
     {
       "id": "entry-3855",
@@ -39355,11 +39355,11 @@
       "id": "entry-3936",
       "glyph_id": "glyph-3936",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "撚",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "29358a82714ae3b27583a80f1ef45e0f1aa925befd2bc44db5f387f77bb8da42"
+      "approved_svg_sha256": "3291a23fcce08097dfc61ae4fc46bc3f09a5cd4e3b11ff2a11ff531f1d8ffcfd"
     },
     {
       "id": "entry-3937",
@@ -39675,11 +39675,11 @@
       "id": "entry-3968",
       "glyph_id": "glyph-3968",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "橪",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "ff112d45a35f921c106419b7cde83a1fcdcec890e28f43910e58727a46b1acfc"
+      "approved_svg_sha256": "c792f8e730ae529f66b2bd9d27f5e4ba0f8453cfca7007baf807cdb5c281177c"
     },
     {
       "id": "entry-3969",
@@ -41265,11 +41265,11 @@
       "id": "entry-4127",
       "glyph_id": "glyph-4127",
       "method": "简字",
-      "idea": "将“氵”简化为一竖。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。将“氵”简化为一竖。",
       "original": "泚",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "f9c1d92960c07056d9ee886c6d118aaad7207a3d7360f3c3986f8afc03c5984a"
+      "approved_svg_sha256": "dac7011f5b67ca5e8944f756f08df75af6048509de132c79fa12cca8c8f26687"
     },
     {
       "id": "entry-4128",
@@ -46085,11 +46085,11 @@
       "id": "entry-4609",
       "glyph_id": "glyph-4609",
       "method": "简字",
-      "idea": "将“氵”简化为一竖。",
+      "idea": "保留三点水简化的一竖，右边的「竟」改用「经」的右半边。",
       "original": "滰",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "e096b5a63643de4a98b882c008eae6f398bab545eba4df440d189f0939c15b57"
+      "approved_svg_sha256": "4d4357b93cac781fd8ec5ae2fc6c58cf092f62a22d9e83fe19e75cf6d8a8c0d5"
     },
     {
       "id": "entry-4610",
@@ -49475,11 +49475,11 @@
       "id": "entry-4948",
       "glyph_id": "glyph-4948",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "保留左上短撇和横撇，两道平行斜点穿过长撇，四点底简化为长横，撇尾收在底横以内。",
       "original": "然",
-      "revision": 5,
+      "revision": 6,
       "status": "用户确认",
-      "approved_svg_sha256": "c282b159b318d09617b46a14332c7c3839235cdec317408ad4fe9ef53667d4fd"
+      "approved_svg_sha256": "2654763dba05d3d1c6520cccad21d6293df1491bfbebf8f72d0823e82580a85a"
     },
     {
       "id": "entry-4949",
@@ -49595,11 +49595,11 @@
       "id": "entry-4960",
       "glyph_id": "glyph-4960",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "燃",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "3b6efdf01256d6debff90931cf5dcf4ff87401796133026d4205d8f923980722"
+      "approved_svg_sha256": "a7e5e19aa52c0c9192ba701236bfd1d8c92c7fc11b5866cd6e01671b0e8df152"
     },
     {
       "id": "entry-4961",
@@ -51005,11 +51005,11 @@
       "id": "entry-5101",
       "glyph_id": "glyph-5101",
       "method": "简字",
-      "idea": "将“糹”简化为一竖。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。将“糹”简化为一竖。",
       "original": "紪",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "0fe92626b9324bdedafbc1205583f532191c8416aaee29b5ca99a85c0a4995d7"
+      "approved_svg_sha256": "788e604dabaddc3626575547d1606a4f2429c6ec9017d264bd1200e2e79134a8"
     },
     {
       "id": "entry-5102",
@@ -53315,11 +53315,11 @@
       "id": "entry-5332",
       "glyph_id": "glyph-5332",
       "method": "简字",
-      "idea": "将“灬”简化为一横，将“糹”简化为一竖。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。保留「糹」简化的一竖。",
       "original": "繎",
-      "revision": 5,
+      "revision": 6,
       "status": "用户确认",
-      "approved_svg_sha256": "fd70b82ce8b9495ccd44bf112e506af8794733e43b0ee4c1f324e050f93c3926"
+      "approved_svg_sha256": "6fe0015857cd3fcf998ac2711370c9af10be8bdd9daadd18f0d2fad24ce60e20"
     },
     {
       "id": "entry-5333",
@@ -56735,11 +56735,11 @@
       "id": "entry-5674",
       "glyph_id": "glyph-5674",
       "method": "简字",
-      "idea": "将“灬”简化为一横。足旁简作丁形，竖末向左回折，再向右上提穿过主竖。新足旁取形于五线谱中的音符标记，寓意像乐谱一样行进。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。足旁简作丁形，竖末向左回折，再向右上提穿过主竖。新足旁取形于五线谱中的音符标记，寓意像乐谱一样行进。",
       "original": "蹨",
-      "revision": 6,
+      "revision": 7,
       "status": "用户确认",
-      "approved_svg_sha256": "3a3d8db2923e2d52f91a79660706e78c4f7a0cdd814d16f7d39a8e47a422271a"
+      "approved_svg_sha256": "5f4713de3198136aa627d06a2e12667d98300f00e3f4ed0641e1d1e22a7e8fe9"
     },
     {
       "id": "entry-5675",
@@ -59625,11 +59625,11 @@
       "id": "entry-5963",
       "glyph_id": "glyph-5963",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。将“灬”简化为一横。",
       "original": "鮆",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "43c2c1355f44d357e1ef968ac977944fcd67f992f0b92032d40fc1020867c062"
+      "approved_svg_sha256": "50462f6d9bfd75d230ea824b1df788f60c15aa5e75cdb0ef91046fa8e4c02b7b"
     },
     {
       "id": "entry-5964",
@@ -62435,11 +62435,11 @@
       "id": "entry-6244",
       "glyph_id": "glyph-6244",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。将“灬”简化为一横。",
       "original": "鴜",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "c314930cfabf5a679881a630552139ee8c54f5443738f2c7825886e74746b65a"
+      "approved_svg_sha256": "71e557cd5fa01d746cfa1f3814151c1b8072f976a0dcc3e8c24e19efa1bc4908"
     },
     {
       "id": "entry-6245",
@@ -65355,11 +65355,11 @@
       "id": "entry-6536",
       "glyph_id": "glyph-6536",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "㒄",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "1e74ea51bd809861c9657cd416bcca10f1b7774a0944d9c4c028a3459a41a0a9"
+      "approved_svg_sha256": "33a1c2f4375330ea7859cb84b77624dde26f1ee5f422ce321c3d9087e39d430a"
     },
     {
       "id": "entry-6537",
@@ -65745,11 +65745,11 @@
       "id": "entry-6575",
       "glyph_id": "glyph-6575",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "㜣",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "de80deacc2924b8b80e5a32652da44ba24cec0f6f55bd1fabe9dd498467ed0e4"
+      "approved_svg_sha256": "69895753ee5cf6b2b4ab90bb4f411f095071402e6d27d920c57edd81668b0afc"
     },
     {
       "id": "entry-6576",
@@ -65875,11 +65875,11 @@
       "id": "entry-6588",
       "glyph_id": "glyph-6588",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "㦓",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "3e61eedb5b09de6ba8aadd220b8e6f186336e361cdee4180a50a0fc0da703a23"
+      "approved_svg_sha256": "67be40a89c297f49131ca8ff0d246ce3a010e7f9a76e92c5cf983bc234ff24a3"
     },
     {
       "id": "entry-6589",
@@ -66015,11 +66015,11 @@
       "id": "entry-6602",
       "glyph_id": "glyph-6602",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "㬗",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "6cdec15b371cb349ca65272517c10201a037e16715efb230f5c13606decaf244"
+      "approved_svg_sha256": "e11b0e65bc94c4e323163887036dc783b326c2feadfca63676b4f1beee5371ec"
     },
     {
       "id": "entry-6603",
@@ -69885,11 +69885,11 @@
       "id": "entry-6989",
       "glyph_id": "glyph-6989",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "䔳",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "e2b497e1671eaed395ce5c50716a82f9793d793ab9fb6c286618589d2f831401"
+      "approved_svg_sha256": "dfb3ad4df07175b8e8dd8164094825d42d243c3a6b4f67696e74db2e9f07039e"
     },
     {
       "id": "entry-6990",
@@ -72545,11 +72545,11 @@
       "id": "entry-7255",
       "glyph_id": "glyph-7255",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。将“灬”简化为一横。",
       "original": "䳄",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "5c6941ab3ddbcb744729e21994a28d71c61b01495181a0b33399f8a4e98a394b"
+      "approved_svg_sha256": "add6dfacdab15b48674358dc7583fd45a84ccf7a215c477a904bdb8fdb69a613"
     },
     {
       "id": "entry-7256",
@@ -73065,11 +73065,11 @@
       "id": "entry-7307",
       "glyph_id": "glyph-7307",
       "method": "简字",
-      "idea": "将两处“灬”分别简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。右部「鳥」的四点底仍写一横。",
       "original": "䳿",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "9670625df50a58cfb05c0d64e54c412fe3bd24254b355f09fc9df9b110b28b28"
+      "approved_svg_sha256": "c7c327945f3335ae9e6b691420f4b00d5b2f7ec69f3ceb3c6ca96446ddacdbc3"
     },
     {
       "id": "entry-7308",
@@ -74295,11 +74295,11 @@
       "id": "entry-7430",
       "glyph_id": "glyph-7430",
       "method": "简字",
-      "idea": "将“氵”简化为一竖。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。将“氵”简化为一竖。",
       "original": "𣸆",
-      "revision": 2,
+      "revision": 3,
       "status": "用户确认",
-      "approved_svg_sha256": "2b2a89bba8331fbd4e00e51babab7220f6452879e8c89e8f5d78ca8feeac43ed"
+      "approved_svg_sha256": "76f433fe14726956bac5d3794b0cd9ebea3d0ecf56a83488faca4da6df906f69"
     },
     {
       "id": "entry-7431",
@@ -77005,11 +77005,11 @@
       "id": "entry-7701",
       "glyph_id": "glyph-7701",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "类推「然」的简法，两道平行斜点穿过长撇，底部写一长横。",
       "original": "撚",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "e39a692ac3fef5c3e016f1898867d71ac65f1672ab0cdcf7c0672650b467d3f1"
+      "approved_svg_sha256": "0349c5eb6cb115956f2f2ad1c1a30b84e8c3304591526ac60029067715445665"
     },
     {
       "id": "entry-7702",
@@ -77425,11 +77425,11 @@
       "id": "entry-7743",
       "glyph_id": "glyph-7743",
       "method": "简字",
-      "idea": "字中“隹”保留左撇和长竖，长竖下段兼作方框左边，框高约为竖长的四分之三。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。字中“隹”保留左撇和长竖，长竖下段兼作方框左边，框高约为竖长的四分之三。",
       "original": "雌",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "6c8e2328ace7b9ce1629d1a8f98d79e92bdaeceabb8bc3407b626929650d4336"
+      "approved_svg_sha256": "45c2c51d49722b99fa66dffd489124f4978151be6088fb33016e1fd6929a2864"
     },
     {
       "id": "entry-7744",
@@ -91335,11 +91335,11 @@
       "id": "entry-9134",
       "glyph_id": "glyph-9134",
       "method": "简字",
-      "idea": "足旁简作丁形，竖末向左回折，再向右上提穿过主竖。新足旁取形于五线谱中的音符标记，寓意像乐谱一样行进。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。足旁简作丁形，竖末向左回折，再向右上提穿过主竖。新足旁取形于五线谱中的音符标记，寓意像乐谱一样行进。",
       "original": "䠕",
-      "revision": 2,
+      "revision": 3,
       "status": "用户确认",
-      "approved_svg_sha256": "3540e4b4d359089f2266e4a16affd94a894bcfe4a1b578dbef2909d6abb74ff4"
+      "approved_svg_sha256": "db2a3cb177ed3aaaded4cbd7137392547f443919982216da77634d743024f64c"
     },
     {
       "id": "entry-9135",
@@ -91795,11 +91795,11 @@
       "id": "entry-9180",
       "glyph_id": "glyph-9180",
       "method": "简字",
-      "idea": "足旁简作丁形，竖末向左回折，再向右上提穿过主竖。新足旁取形于五线谱中的音符标记，寓意像乐谱一样行进。",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。足旁简作丁形，竖末向左回折，再向右上提穿过主竖。新足旁取形于五线谱中的音符标记，寓意像乐谱一样行进。",
       "original": "跐",
-      "revision": 2,
+      "revision": 3,
       "status": "用户确认",
-      "approved_svg_sha256": "53b962795114e1eca17970ab621711c722645fa169bcd22e20045b0b4287c172"
+      "approved_svg_sha256": "1a9a655c297f35c7d45baf17d00aeaa23a4b5eea903bade5b0f8d05ec03fb620"
     },
     {
       "id": "entry-9181",
@@ -96220,6 +96220,696 @@
       "revision": 1,
       "status": "用户确认",
       "approved_svg_sha256": "3544310823fed6fde70ef9ef19ae4c2aeb49b5c1f4f89a7ae620c9146307b883"
+    },
+    {
+      "id": "entry-9623",
+      "glyph_id": "glyph-9623",
+      "method": "简字",
+      "idea": "取「经」的右半边，舒展为独体字。",
+      "original": "竟",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "98432acb33f0814335c5f772cb78f414744f4d8f98923a849bc61fe9d234808a"
+    },
+    {
+      "id": "entry-9624",
+      "glyph_id": "glyph-9624",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "傹",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "19a2edb46f6c3567c6f45e7eb2faae680b367de163c921f9ed0e4d55ccd5cd37"
+    },
+    {
+      "id": "entry-9625",
+      "glyph_id": "glyph-9625",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "境",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4c06371acc1398100e3622767824331c61da8ecc9d3af7fcd9a398a29436624c"
+    },
+    {
+      "id": "entry-9626",
+      "glyph_id": "glyph-9626",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "摬",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "c27c1d5b9dbc256da2599782c55f04cbad49270e1a47e7c0be3d54c8dc797dbe"
+    },
+    {
+      "id": "entry-9627",
+      "glyph_id": "glyph-9627",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "樈",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "dfb5c321fa30e4e6a2dbdefe655e7233dbf57405e56aacf4224d4dd34d4b3462"
+    },
+    {
+      "id": "entry-9628",
+      "glyph_id": "glyph-9628",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "獍",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "b2a464518a6bddd924376ca372a06395f78219a7258cc6ca8b03ae99306f04f9"
+    },
+    {
+      "id": "entry-9629",
+      "glyph_id": "glyph-9629",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "璄",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "5abe19459a9ef4a3780fef0716d146ff244c69b222650301a51918d40c16ca23"
+    },
+    {
+      "id": "entry-9630",
+      "glyph_id": "glyph-9630",
+      "method": "简字",
+      "idea": "左右两个「竟」都类推简化，取「经」的右半边。",
+      "original": "竸",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "cc0d0cba1b9c097456e3672c5c28729559d844b67042f7293bd08b9f35350fba"
+    },
+    {
+      "id": "entry-9631",
+      "glyph_id": "glyph-9631",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "糡",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "e46074edc2a8f8f8d491894fc8d6d3bb387e54bfeea00fb2239ceebeea2038ae"
+    },
+    {
+      "id": "entry-9632",
+      "glyph_id": "glyph-9632",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "鏡",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "7e2c390078147a0e06b3a6cf359cfd95ac5b9a32e7f20f118b6ef20ba8609ee1"
+    },
+    {
+      "id": "entry-9633",
+      "glyph_id": "glyph-9633",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "镜",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "933317a1957c7cd7d2ffdb279ca56e2022c9c4e37d5678c84b12d26e5ef35f2e"
+    },
+    {
+      "id": "entry-9634",
+      "glyph_id": "glyph-9634",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "䔔",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "868867816c2270103328bc3870feb3ff94e965b18aabb3c94d804e4757da9161"
+    },
+    {
+      "id": "entry-9635",
+      "glyph_id": "glyph-9635",
+      "method": "简字",
+      "idea": "类推「竟」的简法，将「竟」部件写成「经」的右半边。",
+      "original": "䭗",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "b27b0ca171f0e5ab1b2aaa3ec574aaf3bdd9e1af0b0857088bfcf64973f77443"
+    },
+    {
+      "id": "entry-9636",
+      "glyph_id": "glyph-9636",
+      "method": "简字",
+      "idea": "左竖与右侧竖弯钩之间写两横，拉开间距，两横接到竖弯钩处收笔。",
+      "original": "此",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "f00155ccd178f2ac9ede72d3c71f4ca76b2de40943a7f49144a595c460688edb"
+    },
+    {
+      "id": "entry-9637",
+      "glyph_id": "glyph-9637",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "些",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "9f5a559267ca2d6585cfc424a3dba9cf27e412ac28b10c35c0e771569790e03f"
+    },
+    {
+      "id": "entry-9638",
+      "glyph_id": "glyph-9638",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "佌",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "ecad2531dc52358d4b41ae5cbd55619950d819c8b214f1025b3ef2abbd0bd45d"
+    },
+    {
+      "id": "entry-9639",
+      "glyph_id": "glyph-9639",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "呰",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "95b504288d12ba230dfa004675f01f7c35a4c65c17683b93030f42aae32d47cd"
+    },
+    {
+      "id": "entry-9640",
+      "glyph_id": "glyph-9640",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "呲",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "1c801d2960748f1028584f47a61044b870d496b95af11bc09afc36655dba1004"
+    },
+    {
+      "id": "entry-9641",
+      "glyph_id": "glyph-9641",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "啙",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "eaf6fe36c77858d62013da8cf0c054766bb7796c278300858963d77bb76038d7"
+    },
+    {
+      "id": "entry-9642",
+      "glyph_id": "glyph-9642",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "姕",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "dc37c60dff4c85167792f23dd6f91cfb2f1730b363e40b0b4e622706db42864a"
+    },
+    {
+      "id": "entry-9643",
+      "glyph_id": "glyph-9643",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "庛",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "d6ce7527b2e142c18ba8d52108e87a39d7db9e217c03d03e79ee2e543ba7a4d1"
+    },
+    {
+      "id": "entry-9644",
+      "glyph_id": "glyph-9644",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "柴",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "16e473fd7a4d1da0790c36e41d0c16c663fc3d77ba9660f9e66f6f18de7f2d75"
+    },
+    {
+      "id": "entry-9645",
+      "glyph_id": "glyph-9645",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "歶",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "7676c5eadd759e2b24adc8e142776f5183f516c8315bcee25be4777b6056e175"
+    },
+    {
+      "id": "entry-9646",
+      "glyph_id": "glyph-9646",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "玼",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "767c16e66f5bd6b8bbf01fefd0c8daa2c7373d5434fb553c2258809928758c05"
+    },
+    {
+      "id": "entry-9647",
+      "glyph_id": "glyph-9647",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "疵",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "c9155501d999fbd680b682a5557d485a99bf081874d143fa8cdf7dca0900bc8b"
+    },
+    {
+      "id": "entry-9648",
+      "glyph_id": "glyph-9648",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "皉",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "ae97dee8fc5e72af822c45413e866f0cfc636a370fee380534e15bba1ae3b95b"
+    },
+    {
+      "id": "entry-9649",
+      "glyph_id": "glyph-9649",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "眥",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "5c6e27759344607cd39945e2c6c2d01c67204f7cdc3393905a64cc0a50740d7b"
+    },
+    {
+      "id": "entry-9650",
+      "glyph_id": "glyph-9650",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "眦",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "182f00e74cd363f55b00d7579def39c9d39da07b129dabc96fb8483a4a505d76"
+    },
+    {
+      "id": "entry-9651",
+      "glyph_id": "glyph-9651",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "砦",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "7d1e94bd7383385ac5fb215277d420452f9b17713184c290a22714f7a116a6d1"
+    },
+    {
+      "id": "entry-9652",
+      "glyph_id": "glyph-9652",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "祡",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "1f133da9ed4ae08a2d3a76ae622c2fda2c435d346a4dd747940c8f135c8bcbf2"
+    },
+    {
+      "id": "entry-9653",
+      "glyph_id": "glyph-9653",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "紫",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4e70e692d18e3ffe4eca0e9ab5b797a6bff0f155b4701034489543f8657d2efb"
+    },
+    {
+      "id": "entry-9654",
+      "glyph_id": "glyph-9654",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "胔",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "44cd071d4b54486a4b214794abbc2ac0427a2a971e3e28d377bc53873fadf917"
+    },
+    {
+      "id": "entry-9655",
+      "glyph_id": "glyph-9655",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "茈",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "012df8d9c0e879a6ef556ccf5d1977fe9177b05d6abfc0b09152d3da33df7b00"
+    },
+    {
+      "id": "entry-9656",
+      "glyph_id": "glyph-9656",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "觜",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "1418f9253fabb302c70b9f474b9c5b42cb875df999e41322fc91df9f9be83e27"
+    },
+    {
+      "id": "entry-9657",
+      "glyph_id": "glyph-9657",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "訾",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "3fe64504d7218ead66b1c8996306b4d9381642e48bbae8bae4ed1948e5deb1e0"
+    },
+    {
+      "id": "entry-9658",
+      "glyph_id": "glyph-9658",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "訿",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "ada64897629603860504d48b98a4d788d833da2eb491b3d1ba494e56bb1440ec"
+    },
+    {
+      "id": "entry-9659",
+      "glyph_id": "glyph-9659",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "貲",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "fb3ae11a5ec3b088e893071972651fd894550130f5bf410ac6eee5406bbca18f"
+    },
+    {
+      "id": "entry-9660",
+      "glyph_id": "glyph-9660",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "赀",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "0423ed7bcaba3580152d0a0a8f1cc3528018f53b049e570b3104fa6dcac9cd07"
+    },
+    {
+      "id": "entry-9661",
+      "glyph_id": "glyph-9661",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "鈭",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "b716c292e6169ff33903ea71ef0a8887489eb7620273b4cf41ad9a10d65b6565"
+    },
+    {
+      "id": "entry-9662",
+      "glyph_id": "glyph-9662",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "頾",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4dfc9abbfd8a014a07f6fe6eddf17b81c516c0a29fd050c5072a68917e86b998"
+    },
+    {
+      "id": "entry-9663",
+      "glyph_id": "glyph-9663",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "頿",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "f9c43d8ea4a92a726e7dd73cf0606347cca072f05deaef676dcce8463315c1fd"
+    },
+    {
+      "id": "entry-9664",
+      "glyph_id": "glyph-9664",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "飺",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "fa2ceca4aeeb174ac147efe7f346562d92ec88b85c8ed4894c855bab747de00a"
+    },
+    {
+      "id": "entry-9665",
+      "glyph_id": "glyph-9665",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "髭",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "2ef999e7cef86b3dd19170c89791b9826cffa1993e9f2c422db99fc75d72f9a6"
+    },
+    {
+      "id": "entry-9666",
+      "glyph_id": "glyph-9666",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "齜",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "5a02cf773177b0e8eedb689e123a145da052cac60cdbdcb60ee14cae6246a43c"
+    },
+    {
+      "id": "entry-9667",
+      "glyph_id": "glyph-9667",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "龇",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "2ade017a582f356a47ec920fecc669bb80ca885c63d063952bb57e6381d878af"
+    },
+    {
+      "id": "entry-9668",
+      "glyph_id": "glyph-9668",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㖢",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "3b0bc3e79ef7d09bc2b89d24090f4654c61030bb7047cc65d658b89194d5f80f"
+    },
+    {
+      "id": "entry-9669",
+      "glyph_id": "glyph-9669",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㗪",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "1253ebf6f0c14db01fd8fb35b832546d423e4aa063f159a6ef6ced39d2fef102"
+    },
+    {
+      "id": "entry-9670",
+      "glyph_id": "glyph-9670",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㘹",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "6fa7ef7f1673dfac70f3f2f3297d288e9e340c5c77461d775e2df4d4706b0a41"
+    },
+    {
+      "id": "entry-9671",
+      "glyph_id": "glyph-9671",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㠿",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "3434013974725aee2332281a12b07b1d2375aaa1fc806ec01f4a75be9de81884"
+    },
+    {
+      "id": "entry-9672",
+      "glyph_id": "glyph-9672",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㧗",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "aa0107e121501f52f35dd3bcc3fc99afb03794e2e3128bf3c3c2559c13386ba5"
+    },
+    {
+      "id": "entry-9673",
+      "glyph_id": "glyph-9673",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㧘",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "fb4fad093b6a9af7368a7a155ce07875ca7ca0748653386f364b0466cfa5a64b"
+    },
+    {
+      "id": "entry-9674",
+      "glyph_id": "glyph-9674",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㫮",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "e20d7d58964d93904c2602a0401d5cc2a25befc8791653965eaaff43b5e9fd14"
+    },
+    {
+      "id": "entry-9675",
+      "glyph_id": "glyph-9675",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㭰",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "1f90ac4a4af6d04b1f7a87f226205d49fdb41435fa728b7df9a141e210a173aa"
+    },
+    {
+      "id": "entry-9676",
+      "glyph_id": "glyph-9676",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㰣",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "5974f0a10515c2b78b49e579789e1ef1379326c438ed188e94e94f2d84324a22"
+    },
+    {
+      "id": "entry-9677",
+      "glyph_id": "glyph-9677",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㱔",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "8a5fa24c3cd5a1ad8de403fc92587cdd13797ad041aab6a6ae348957a29f61fa"
+    },
+    {
+      "id": "entry-9678",
+      "glyph_id": "glyph-9678",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㾚",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "56dd7a9c1aa0f44d783349f2cfeba7c07b9089f08a6a1216d98dc2c95bba2dd5"
+    },
+    {
+      "id": "entry-9679",
+      "glyph_id": "glyph-9679",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "㾹",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "7c8ebf11111d616ab6a25d41f132e8d3d81fd61ff18ba70cd3d745e73977c4d7"
+    },
+    {
+      "id": "entry-9680",
+      "glyph_id": "glyph-9680",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "䂑",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "834347aac4feaf693ba0c87fb0ec43d49c80e3a5e8eb1923fe94d5bd9764c4ed"
+    },
+    {
+      "id": "entry-9681",
+      "glyph_id": "glyph-9681",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "䂣",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "bd53edbfa52642a63b7439a95d5c7e2d3e14f4b5015fe5fcda7415dc51a89820"
+    },
+    {
+      "id": "entry-9682",
+      "glyph_id": "glyph-9682",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "䓱",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "58c7ab596c6016ce69716c425eacc62c1e8710aaf8c7c3be0c422778d8c7c02f"
+    },
+    {
+      "id": "entry-9683",
+      "glyph_id": "glyph-9683",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "䔝",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "777f497fd08ab4517144b2948af8f9350689b5515afa010759a5b54ad47efc79"
+    },
+    {
+      "id": "entry-9684",
+      "glyph_id": "glyph-9684",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "䖪",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "004ece8b4b881e4d109090c1b560e51d9a73270dfd7cff02e72e15fb80611a46"
+    },
+    {
+      "id": "entry-9685",
+      "glyph_id": "glyph-9685",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "䘣",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "b737d52934846539a95efcca3d0da9635667153aac45aa64146343a09f5a75d7"
+    },
+    {
+      "id": "entry-9686",
+      "glyph_id": "glyph-9686",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "𫚖",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "5a8d587a6b80272815effe8efc77158253aebb52ccd229b7f38036bb2d8bfeaf"
+    },
+    {
+      "id": "entry-9687",
+      "glyph_id": "glyph-9687",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "偨",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "e6135d086c8e0c19889d63093ff24849c4dde6758a19f1151297b16f52ebd86b"
+    },
+    {
+      "id": "entry-9688",
+      "glyph_id": "glyph-9688",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "喍",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4f315986ab73d200dfe609996fb5b8ab188f5d661ae730e7ec9b13bd0065c27f"
+    },
+    {
+      "id": "entry-9689",
+      "glyph_id": "glyph-9689",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "嘴",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "b22627ed9f8624b36486b39b5f30f367da107859c68fb630a425db0e5e945a1c"
+    },
+    {
+      "id": "entry-9690",
+      "glyph_id": "glyph-9690",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "橴",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "3b12263a6ebb676ea8ddd78a8ce119042f9cb2c793264f9a2dcf57dabb949255"
+    },
+    {
+      "id": "entry-9691",
+      "glyph_id": "glyph-9691",
+      "method": "简字",
+      "idea": "类推「此」的简法，两横从左竖连至右侧竖弯钩，不向右穿出。",
+      "original": "蟕",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "2e5d350e3d5c0d6bd1315fc7d5ad2c167e3d64f3946b15dc06b451b2692199f5"
     }
   ]
 }

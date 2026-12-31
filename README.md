@@ -4,9 +4,9 @@
 
 ## 当前版本
 
-再简黑体 Regular 1.016，字典收录 9,622 个条目，部件目录收录 23 个部件。[下载再简黑体 Regular](releases/ZaiJianSans-Regular.otf)。
+再简黑体 Regular 1.018，字典收录 9,691 个条目，部件目录收录 23 个部件。[下载再简黑体 Regular](releases/ZaiJianSans-Regular.otf)。
 
-「垂」取数学中的垂直符号「⊥」，「锤、捶、睡」等 29 字类推。全系 30 字均记作意字，其中新增 23 字，修订 7 字。
+「然」以两道斜点穿过长撇，底部写一长横。「此」的两横从左竖连至右侧竖弯钩。两系共 80 字，均记作简字，新增 56 字，修订 24 字。
 
 字体菜单中显示为 **ZaiJian Sans**。可直接打开[高频字参考](design/inventories/frequency-3000.html)，或查看[历次样张](proofs/README.md)和[更新记录](CHANGELOG.md)。
 
