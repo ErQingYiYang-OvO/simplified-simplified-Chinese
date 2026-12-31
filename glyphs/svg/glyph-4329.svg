@@ -2,9 +2,7 @@
 <!-- Generator: Adobe Illustrator 30.8.1, SVG Export Plug-In . SVG Version: 9.03 Build 0)  -->
 <svg version="1.1" id="&#x56FE;&#x5C42;_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
 	 y="0px" viewBox="0 0 1000 1000" style="enable-background:new 0 0 1000 1000;" xml:space="preserve">
-<g id="u6DB6" transform="translate(0 880) scale(1 -1)">
-	<path d="M871,764l-51,59c-122-29-341-49-524-58c8-17,17-44,19-60c75,3,157,8,237,15V618H280v-64h85V415H257v-68h108V204h-83v-64
-		h270V9H295v-66h601V9H626v131h278v64h-89v143h104v68H815v139h76v64H626v109C717,737,803,749,871,764z M552,554V415H434v139H552z
-		 M626,554h119V415H626V554z M552,204H434v143h118V204z M626,204v143h119V204H626z M115-45h73v831h-73V-45z"/>
+<g transform="translate(0 880) scale(1 -1)">
+	<path style="fill:#202720;" d="M128-45h79v831h-79V-45z M543,790V46H294v-76h618v76H625v744H543z"/>
 </g>
 </svg>

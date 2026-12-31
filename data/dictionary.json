@@ -1715,11 +1715,11 @@
       "id": "entry-0172",
       "glyph_id": "glyph-0172",
       "method": "简字",
-      "idea": "在原字形中，将完整的月部件简化为横折钩。",
+      "idea": "在原字形中，将完整的月部件简化为横折钩。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "䐧",
-      "revision": 2,
+      "revision": 3,
       "status": "用户确认",
-      "approved_svg_sha256": "8a20a043aa69c33856a0f8776c6ee2bd4e93307bdaef5e1e1049ce5f063cc912"
+      "approved_svg_sha256": "ac8b778408cde4216efa39a9b69c0e1c9b3aff37c49df665ad59e3d9b72404a6"
     },
     {
       "id": "entry-0173",
@@ -7714,12 +7714,12 @@
     {
       "id": "entry-0772",
       "glyph_id": "glyph-0772",
-      "method": "简字",
-      "idea": "在原字形中，将完整的月部件简化为横折钩。",
+      "method": "意字",
+      "idea": "在原字形中，将完整的月部件简化为横折钩。类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
       "original": "腄",
-      "revision": 1,
+      "revision": 2,
       "status": "用户确认",
-      "approved_svg_sha256": "9b6129d4526f7babbd9701f03f704d80212da3cebcfaff0a097925a7b5fb7611"
+      "approved_svg_sha256": "3be9bc9aac688c139b79d88c2b19b6f0dc66547469e70385ddbbf254f08c0ac1"
     },
     {
       "id": "entry-0773",
@@ -8445,11 +8445,11 @@
       "id": "entry-0845",
       "glyph_id": "glyph-0845",
       "method": "简字",
-      "idea": "在原字形中，将完整的月部件简化为横折钩。",
+      "idea": "在原字形中，将完整的月部件简化为横折钩。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "膏",
-      "revision": 2,
+      "revision": 3,
       "status": "用户确认",
-      "approved_svg_sha256": "e5ab0d695708d65816c4a72d1d242b75c5a7a1b29a982ab16e1c61e576e2750f"
+      "approved_svg_sha256": "4c1a03d6c534885014cbdfeec6fc0496e361ece97ef3d7bc78b33a5b292b5350"
     },
     {
       "id": "entry-0846",
@@ -10815,11 +10815,11 @@
       "id": "entry-1082",
       "glyph_id": "glyph-1082",
       "method": "简字",
-      "idea": "在原字形中，将完整的月部件简化为横折钩。",
+      "idea": "在原字形中，将完整的月部件简化为横折钩。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "髇",
-      "revision": 1,
+      "revision": 2,
       "status": "用户确认",
-      "approved_svg_sha256": "6f52996e0d04cbb5bc32cbabc3fdfca720d54b29b008904619e1000e345b95f4"
+      "approved_svg_sha256": "e9aa9cbf00dd06f73ed91988044f20a1c48c30d107407d7ddb5309768d3fc143"
     },
     {
       "id": "entry-1083",
@@ -12035,11 +12035,11 @@
       "id": "entry-1204",
       "glyph_id": "glyph-1204",
       "method": "简字",
-      "idea": "在原字形中，将完整的月部件简化为横折钩。",
+      "idea": "在原字形中，将完整的月部件简化为横折钩。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "𧀎",
-      "revision": 1,
+      "revision": 2,
       "status": "用户确认",
-      "approved_svg_sha256": "907faf4f051659c91c0c5785f1d0ca7beb30221cdb04d12b54d8b77f857fa9ca"
+      "approved_svg_sha256": "01fd56d3a85a374b030265406a9276c6aa42749151773ebcd8795740ca69bdb1"
     },
     {
       "id": "entry-1205",
@@ -43284,12 +43284,12 @@
     {
       "id": "entry-4329",
       "glyph_id": "glyph-4329",
-      "method": "简字",
-      "idea": "将“氵”简化为一竖。",
+      "method": "意字",
+      "idea": "将“氵”简化为一竖。类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
       "original": "涶",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "576df4f80c2c10b86a9a66a8c2cd801d1f5b5d81d9159e0ddc8af684cf23656f"
+      "approved_svg_sha256": "5af8a0a203ba581e7bc1075a6810423842f6954581a929e35b6df6d07711745e"
     },
     {
       "id": "entry-4330",
@@ -45745,11 +45745,11 @@
       "id": "entry-4575",
       "glyph_id": "glyph-4575",
       "method": "简字",
-      "idea": "将“氵”简化为一竖。",
+      "idea": "将“氵”简化为一竖。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "滈",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "d7a67cb8da75d35b0b0c28a9e5c14c2c7532e211bbadfe08d1736aae82013923"
+      "approved_svg_sha256": "f0d7c4187d61d7a94ef0a41c391b80c03d98271a506e79584ea078051eaa8b3f"
     },
     {
       "id": "entry-4576",
@@ -48675,11 +48675,11 @@
       "id": "entry-4868",
       "glyph_id": "glyph-4868",
       "method": "简字",
-      "idea": "将“氵”简化为一竖。",
+      "idea": "将“氵”简化为一竖。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "瀥",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "7a39a47f67fbf753b65430ffb23a3874d5f2ce2e01808b5db7d11da6275b9df6"
+      "approved_svg_sha256": "5357186fed3861681ec57e5afd9fdeedbbdd714eafa92d2979fb7ca618c61084"
     },
     {
       "id": "entry-4869",
@@ -51984,12 +51984,12 @@
     {
       "id": "entry-5199",
       "glyph_id": "glyph-5199",
-      "method": "简字",
-      "idea": "将“糹”简化为一竖。",
+      "method": "意字",
+      "idea": "将“糹”简化为一竖。类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
       "original": "綞",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "8fc3e980c3d8b3a8a4c89eaa3f6ea6cc97f55f6d28b38cadcd767c2d4bc3a51a"
+      "approved_svg_sha256": "04e7b2561a9ca903b9ffa9dd73762bbe2f07aa9735e97a02d55ae058606f10ee"
     },
     {
       "id": "entry-5200",
@@ -52975,11 +52975,11 @@
       "id": "entry-5298",
       "glyph_id": "glyph-5298",
       "method": "简字",
-      "idea": "将“糹”简化为一竖。",
+      "idea": "将“糹”简化为一竖。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "縞",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "6fb64e8e2f316003bcd82e748e364280ec7bf632c15af56c39f2889c91c29012"
+      "approved_svg_sha256": "e4297072f05b98c3d1e2bc31455babb657adb2509e4e86af2c61f291bb40fbde"
     },
     {
       "id": "entry-5299",
@@ -54854,12 +54854,12 @@
     {
       "id": "entry-5486",
       "glyph_id": "glyph-5486",
-      "method": "简字",
-      "idea": "将“纟”简化为一竖。",
+      "method": "意字",
+      "idea": "将“纟”简化为一竖。类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
       "original": "缍",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "8b039c9c8ff6b6ee1e9b3d2abaa195d265645c257a662a21b0ddb571b3de80b2"
+      "approved_svg_sha256": "04e7b2561a9ca903b9ffa9dd73762bbe2f07aa9735e97a02d55ae058606f10ee"
     },
     {
       "id": "entry-5487",
@@ -55005,11 +55005,11 @@
       "id": "entry-5501",
       "glyph_id": "glyph-5501",
       "method": "简字",
-      "idea": "将“纟”简化为一竖。",
+      "idea": "将“纟”简化为一竖。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "缟",
-      "revision": 3,
+      "revision": 4,
       "status": "用户确认",
-      "approved_svg_sha256": "34dc3726aad402176bdd6468736f0a772f587fd403d550d6c94099ebfb206032"
+      "approved_svg_sha256": "43d4d6ad9b312b68d864a30110defdbdddebff06c02d95cb9b6e7e78cf5a6750"
     },
     {
       "id": "entry-5502",
@@ -56055,11 +56055,11 @@
       "id": "entry-5606",
       "glyph_id": "glyph-5606",
       "method": "简字",
-      "idea": "将“氵”简化为一竖。",
+      "idea": "将“氵”简化为一竖。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "薃",
-      "revision": 2,
+      "revision": 3,
       "status": "用户确认",
-      "approved_svg_sha256": "c1d5bc44fdff10c8bb68a8371302be769fca71e92cf2e616bb2d195021531df6"
+      "approved_svg_sha256": "281d1b1603d02ce5ce959c083d71d8d7851d2f6ce9acf4be25369e1b04259fa3"
     },
     {
       "id": "entry-5607",
@@ -61015,11 +61015,11 @@
       "id": "entry-6102",
       "glyph_id": "glyph-6102",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "将“灬”简化为一横。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "鰝",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "93ba54ab6c19739fd7972826da4c27ded20561d8ef61395c1a28a3f30a8c757c"
+      "approved_svg_sha256": "9ce2c2b654b0fb577ed24a66785fd759b7470d26cab8e54e19d593b5ef5c2232"
     },
     {
       "id": "entry-6103",
@@ -63775,11 +63775,11 @@
       "id": "entry-6378",
       "glyph_id": "glyph-6378",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "将“灬”简化为一横。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "鶮",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "66e5a12d7b3186e91ca84b5f7ad2d971b63b567691abbcef4cf477df5cce3e1e"
+      "approved_svg_sha256": "a98b3726b4ee74e288a846deca6b9a2a58df6abfb523b674f7802f4eae4357bc"
     },
     {
       "id": "entry-6379",
@@ -70834,12 +70834,12 @@
     {
       "id": "entry-7084",
       "glyph_id": "glyph-7084",
-      "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "method": "意字",
+      "idea": "将“灬”简化为一横。类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
       "original": "䮔",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "1fee2df6f8e2830a032bdbeeec0fb36e3d4f9ab5ed64c6275928e7981cd9bbc8"
+      "approved_svg_sha256": "3772cbda9532329bdc44e61488675e91642f69df8083a960d7f5865ece3065d1"
     },
     {
       "id": "entry-7085",
@@ -71015,11 +71015,11 @@
       "id": "entry-7102",
       "glyph_id": "glyph-7102",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "将“灬”简化为一横。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "䮦",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "274ec6974c116b1f10885ec5dfdaae23fc716a3e5dddd8e06900f094157b3a48"
+      "approved_svg_sha256": "7f89b1d3e1b40fd971557984c4e6c6e262a39566fdea146e43011247749010e8"
     },
     {
       "id": "entry-7103",
@@ -72794,12 +72794,12 @@
     {
       "id": "entry-7280",
       "glyph_id": "glyph-7280",
-      "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "method": "意字",
+      "idea": "将“灬”简化为一横。类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
       "original": "䳠",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "e98fbfa558e2eccc1c8d49094a9d46a70001a3f829227d6fbd4e1dd77fc4e4e9"
+      "approved_svg_sha256": "dce70bc0bfbd2ac5605c7f642fdbcbec0a47ce65bc87f4b04c0ace9b82cc44d4"
     },
     {
       "id": "entry-7281",
@@ -87724,12 +87724,12 @@
     {
       "id": "entry-8773",
       "glyph_id": "glyph-8773",
-      "method": "简字",
-      "idea": "将竹字头简化为两个向右下的点。",
+      "method": "意字",
+      "idea": "将竹字头简化为两个向右下的点。类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
       "original": "箠",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "6aa536fc8ad09c1bf6d0fde7e1ff80de951088ea7b3ad8fc300ab0774eadc135"
+      "approved_svg_sha256": "5f458bae9e60d5241f6d8503fa77ba06f738ab8eee265bda0afa509aa0b4ca7c"
     },
     {
       "id": "entry-8774",
@@ -88165,11 +88165,11 @@
       "id": "entry-8817",
       "glyph_id": "glyph-8817",
       "method": "简字",
-      "idea": "将竹字头简化为两个向右下的点。",
+      "idea": "将竹字头简化为两个向右下的点。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "篙",
-      "revision": 5,
+      "revision": 6,
       "status": "用户确认",
-      "approved_svg_sha256": "a91369bd705da31003bea4b43a6ba077d203857f8b924b5b2a6caf91f2ab29f0"
+      "approved_svg_sha256": "e346ba67e376eae7d3de21fac7d9c0179d89001139fb68989a2384f62db8b414"
     },
     {
       "id": "entry-8818",
@@ -89675,11 +89675,11 @@
       "id": "entry-8968",
       "glyph_id": "glyph-8968",
       "method": "简字",
-      "idea": "将竹字头简化为两个向右下的点。",
+      "idea": "将竹字头简化为两个向右下的点。类推「高」的简化，去掉「高」中间的口，保留下框内的口。双点下补回「高」的点横。",
       "original": "㰏",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "e83e9e54587bd9be92c12d508ec1ad0dfcf32bdde175ed8c4e2cb5531d131825"
+      "approved_svg_sha256": "55ec6fadc19f09db81e689bc14a105180a6ba71d1ff323e154f221af814e99b5"
     },
     {
       "id": "entry-8969",
@@ -90445,11 +90445,11 @@
       "id": "entry-9045",
       "glyph_id": "glyph-9045",
       "method": "简字",
-      "idea": "将「喿」上部的「品」简化为「又」，保留下方的「木」。",
+      "idea": "将「喿」上部的「品」简化为「又」，保留下方的「木」。类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
       "original": "髞",
-      "revision": 2,
+      "revision": 3,
       "status": "用户确认",
-      "approved_svg_sha256": "6abee3b66847f40a95c618c9ef97aa76d1839c365b9c4987e1f6668c14f747da"
+      "approved_svg_sha256": "75cf8e4e494300c88fc3b254e79ebfeef2f98ccaea2544ada9c0160d325dd9ef"
     },
     {
       "id": "entry-9046",
@@ -95490,6 +95490,736 @@
       "revision": 1,
       "status": "用户确认",
       "approved_svg_sha256": "45e1cf9f91edbc4f2e40b2a31236c0889f5a28b6ae3f3565172f5495208a18d5"
+    },
+    {
+      "id": "entry-9550",
+      "glyph_id": "glyph-9550",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "搞",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "f518c1619cd999ad209692ef49bb60dd6c752809199b1628751be90ee1047cbd"
+    },
+    {
+      "id": "entry-9551",
+      "glyph_id": "glyph-9551",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "稿",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "c6bbe0b8b30d8104fcdfa55fa32e6d1cf336c456c396d7615bd17ccbbd46d6d0"
+    },
+    {
+      "id": "entry-9552",
+      "glyph_id": "glyph-9552",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "敲",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "88e07630cdf1200bf1d3922bdbb3e6bbaec28ee0d18b6713a9ed108db2907472"
+    },
+    {
+      "id": "entry-9553",
+      "glyph_id": "glyph-9553",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "嵩",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "9df47e17caef06f937d3022351bdf20d1082a330453b722afab8d8d68101efc6"
+    },
+    {
+      "id": "entry-9554",
+      "glyph_id": "glyph-9554",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "蒿",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "9a69aa0c435cf4d81c4063aa52ff6c579fe712f3e670b0326742e5dcb2a9bceb"
+    },
+    {
+      "id": "entry-9555",
+      "glyph_id": "glyph-9555",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "镐",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "7161bb8eb7154bf298b326c0d081fd47da9ee7f7a74d10bd0d5ca0d38804e4af"
+    },
+    {
+      "id": "entry-9556",
+      "glyph_id": "glyph-9556",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "槁",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "8440442fcf2c2855e1c9a901fe04e39297336e94a9f0e6bb1337565573860a6e"
+    },
+    {
+      "id": "entry-9557",
+      "glyph_id": "glyph-9557",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "犒",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "42159dd31d48949013778606f8dd7defd0483942667d36422b14089c121e51f1"
+    },
+    {
+      "id": "entry-9558",
+      "glyph_id": "glyph-9558",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "傐",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "f45397e67545c5ca5fe8e5f248a5cf2a69616f7c0e9f08eff75a75171f04462c"
+    },
+    {
+      "id": "entry-9559",
+      "glyph_id": "glyph-9559",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "嗃",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "5a0addbbd2c916079e7ed43b09b5cb971b566f5f189674a3de94e660b02e297e"
+    },
+    {
+      "id": "entry-9560",
+      "glyph_id": "glyph-9560",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "嚆",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "74930c01f5565b5d4bfd4188198aec24739c02eefe7513c3af6ea57a8f9dff5d"
+    },
+    {
+      "id": "entry-9561",
+      "glyph_id": "glyph-9561",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "塙",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "093fa4a01fa221ac1e65374ade234785eb5e0e240f0566b6892987e83c67535e"
+    },
+    {
+      "id": "entry-9562",
+      "glyph_id": "glyph-9562",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "嵪",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "c6e2ddb288a725be0a4a7367f69d3ebd0644e7b9a25848774161bfd21695c149"
+    },
+    {
+      "id": "entry-9563",
+      "glyph_id": "glyph-9563",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "巐",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "5739652a233eab7f3d61e34d73d6f06a41c70d195f4222e5370f120ba0660495"
+    },
+    {
+      "id": "entry-9564",
+      "glyph_id": "glyph-9564",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "暠",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "8edb7f90ef5b7d496574cb84c7133d2d08278def6c0a8fde4fbe941e3212bbc8"
+    },
+    {
+      "id": "entry-9565",
+      "glyph_id": "glyph-9565",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "槀",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "8b0ebc35957f366bd4b4023de7537c0ee9ce485dd135a488322dc448e413ff45"
+    },
+    {
+      "id": "entry-9566",
+      "glyph_id": "glyph-9566",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "歊",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "67bfb15144ff91240d2cf1c3f4a65cbfaa5195c0b24792e333806d5acaf776ac"
+    },
+    {
+      "id": "entry-9567",
+      "glyph_id": "glyph-9567",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "毃",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "9b3624f40b7a65c461e6933ae6463d12a9e3dc3934d19b788202663512f99179"
+    },
+    {
+      "id": "entry-9568",
+      "glyph_id": "glyph-9568",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "熇",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "976606a9a28a00454420e5687689161b44c1bf29751bfdb09c4d6942dab58554"
+    },
+    {
+      "id": "entry-9569",
+      "glyph_id": "glyph-9569",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "燺",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "efb147631bc91a2369ca4029393be444b06445b624c8b9e8ba79f3481a633072"
+    },
+    {
+      "id": "entry-9570",
+      "glyph_id": "glyph-9570",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "皜",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "32ffd6babe39fcb80783d9f957222715d7bdf114830274e9918078979b41f9c3"
+    },
+    {
+      "id": "entry-9571",
+      "glyph_id": "glyph-9571",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "碻",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "3743bdd787c2716eae979fd146179095dfc5f002071a4e14e5aa125ab81732b1"
+    },
+    {
+      "id": "entry-9572",
+      "glyph_id": "glyph-9572",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "禞",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "00501d0f346a94ec19e755a19096e1a6b43253a8b0069b9fa716aa1ffff2a9d0"
+    },
+    {
+      "id": "entry-9573",
+      "glyph_id": "glyph-9573",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "稾",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "8eadfe4321217d46cc5aabd11a64945dbfdf38d77c6353e5c33d5c9416dc2122"
+    },
+    {
+      "id": "entry-9574",
+      "glyph_id": "glyph-9574",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "翯",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "642fdad42df5cf9f4f6193bc81a84df7187fc6b6cd8d2c7309d5f243baaaab11"
+    },
+    {
+      "id": "entry-9575",
+      "glyph_id": "glyph-9575",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "藁",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "8d5edf2885786abea712fcb036295a8a2eeac9d77e6f66d5435ac893f86a05f7"
+    },
+    {
+      "id": "entry-9576",
+      "glyph_id": "glyph-9576",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "藃",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "31bbd98d8681b938a31724f92881bce176c2f2cfabdcca1f8baf60582dbfb612"
+    },
+    {
+      "id": "entry-9577",
+      "glyph_id": "glyph-9577",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "藳",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "e2e2a6d98b675b0a24be9489bf90dc39fe391e1b994e648f11a074ffe3daee3c"
+    },
+    {
+      "id": "entry-9578",
+      "glyph_id": "glyph-9578",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "謞",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "8f3fbcadd2add18258fcd8da5783a47798f55bacf9072da939e9f4cd49aa6a11"
+    },
+    {
+      "id": "entry-9579",
+      "glyph_id": "glyph-9579",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "鄗",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "05dec407edf4d16fb666e99030c8f1c24602cbb4b84177e6e2fd600c887c87d9"
+    },
+    {
+      "id": "entry-9580",
+      "glyph_id": "glyph-9580",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "鎬",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "93d82b6fd66bf8f64c663a9c90114209ed92d141ae7c06c616179284df4e38bd"
+    },
+    {
+      "id": "entry-9581",
+      "glyph_id": "glyph-9581",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "髚",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "3f4b6ea5503d6ec32b1badfd31af90330cadedfe1ffc2d024542287f3f5e686c"
+    },
+    {
+      "id": "entry-9582",
+      "glyph_id": "glyph-9582",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "髛",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "8ac1086093c4493b68ee93c2c71a9925dfe8aa58f27915538c908e1a23cf34fe"
+    },
+    {
+      "id": "entry-9583",
+      "glyph_id": "glyph-9583",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "髜",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "ff865817002c305e09926535030e042230c492152a7b7b126e36f2068b80fd46"
+    },
+    {
+      "id": "entry-9584",
+      "glyph_id": "glyph-9584",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "髝",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "375ce87844de73b4bce54c049e119a776009c5abef8e0056beb39456d1207c82"
+    },
+    {
+      "id": "entry-9585",
+      "glyph_id": "glyph-9585",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "㙜",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "7b7fd70f43506d8578279c91ec0f6d56b9eecc79337819a97bc6cad6fce17afb"
+    },
+    {
+      "id": "entry-9586",
+      "glyph_id": "glyph-9586",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "㙵",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "8a8090eb568a69bce3e51176fbf3da484be57ff27e2d23ac5f8b84996f0e3551"
+    },
+    {
+      "id": "entry-9587",
+      "glyph_id": "glyph-9587",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "㪣",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "7bb5ed50e32120f9362f8208ae91007e3b9bc430779c1f604bd1ffe11ff3a38f"
+    },
+    {
+      "id": "entry-9588",
+      "glyph_id": "glyph-9588",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "㸀",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "c4ee878616e7e6ee7d22c967b491b98a8e1c39bb99ad8e30f2b4ee29d58e2d7b"
+    },
+    {
+      "id": "entry-9589",
+      "glyph_id": "glyph-9589",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "㾸",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "50454618f427fca92a8388f49dcbcf18d15fdd5842f8bf9719d102c223698faf"
+    },
+    {
+      "id": "entry-9590",
+      "glyph_id": "glyph-9590",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "䧚",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "0a66c1723537e11b0bbbb9a57f0c51af38e425ba62e79bf5a1df435c5c14735c"
+    },
+    {
+      "id": "entry-9591",
+      "glyph_id": "glyph-9591",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "䬘",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "2f3dd70351ba868be8f924ee4b49bea550bf0854ebd432d0d447bf78e4cd2a89"
+    },
+    {
+      "id": "entry-9592",
+      "glyph_id": "glyph-9592",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "䯨",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "ede754f6d289473f638922f92e97db22b18f8d205abe5e86ba612afc0a3c5984"
+    },
+    {
+      "id": "entry-9593",
+      "glyph_id": "glyph-9593",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "䯩",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "d0e650a7ac4e6e238d15d2b112defbdbed09e63425764c1327ce5cfd17cea703"
+    },
+    {
+      "id": "entry-9594",
+      "glyph_id": "glyph-9594",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "䯪",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "c54c1b3b844495babc5e847e1c8d0cd6c6fedb0d941ab40f634d3630676f5f89"
+    },
+    {
+      "id": "entry-9595",
+      "glyph_id": "glyph-9595",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "䯫",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "a93d918c75381707a3fcd8e4ce54e5ecdc85f8547625b3bc6ca1bd35e68d7d16"
+    },
+    {
+      "id": "entry-9596",
+      "glyph_id": "glyph-9596",
+      "method": "简字",
+      "idea": "类推「高」的简化，去掉「高」中间的口，保留下框内的口。",
+      "original": "𣉞",
+      "revision": 2,
+      "status": "用户确认",
+      "approved_svg_sha256": "c51bb3c048c0c44cf546719ec4d046af0ad6d2b806d94cccdbae5bcf81aa87b4"
+    },
+    {
+      "id": "entry-9597",
+      "glyph_id": "glyph-9597",
+      "method": "意字",
+      "idea": "左边为金字旁，右边的「二」表示连接，两横形似化学键。",
+      "original": "键",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "c9d7506c80d5be32d0ab4471f896e431c9dea18748a5d14343c27280efa529c9"
+    },
+    {
+      "id": "entry-9598",
+      "glyph_id": "glyph-9598",
+      "method": "借字",
+      "idea": "借用日文字形「囲」，保留「围」的原编码。",
+      "original": "围",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "93abf41634a348d9ad8a17494543068e276cc5528e759acbb0079f9393823884"
+    },
+    {
+      "id": "entry-9599",
+      "glyph_id": "glyph-9599",
+      "method": "简字",
+      "idea": "作者平时书写时觉得繁体「異」更有意思，因此特意将「异」繁化，仍归入简字。",
+      "original": "异",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "d07fdf73b78805094940d99bb49ec35aefce994db00fd84d1b77fc73f8447d50"
+    },
+    {
+      "id": "entry-9600",
+      "glyph_id": "glyph-9600",
+      "method": "意字",
+      "idea": "取数学中表示垂直的符号「⊥」为字形。",
+      "original": "垂",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "cf0b2e2f176703d7bf85ea595292a4375f24b50cc6854adab7c1a370c5a68c8d"
+    },
+    {
+      "id": "entry-9601",
+      "glyph_id": "glyph-9601",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "锤",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "451d12c50328457113a43b5e65611b43947e388b63b5018cd311166f1744c552"
+    },
+    {
+      "id": "entry-9602",
+      "glyph_id": "glyph-9602",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "捶",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "ccea035f3903a004bceea1d755342ae929b32efcef59af0ef0fee9743b604c3f"
+    },
+    {
+      "id": "entry-9603",
+      "glyph_id": "glyph-9603",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "睡",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "fa67dc8ba31d1fe310a51a0e71d25c6469894bd34e1432d585a7650394126574"
+    },
+    {
+      "id": "entry-9604",
+      "glyph_id": "glyph-9604",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "唾",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "acdcd395b0a211fa0766674bb15980ddebe187e42e18ec1424bcad438598bc00"
+    },
+    {
+      "id": "entry-9605",
+      "glyph_id": "glyph-9605",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "陲",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "42754547e3765aead71bff11f7b72196a6e3b8646636802e0f6a6a68b155dad3"
+    },
+    {
+      "id": "entry-9606",
+      "glyph_id": "glyph-9606",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "錘",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "485c4f403e2082856f968e856ac5fd42e9ead4ee6764cc115aff3803dfd23e09"
+    },
+    {
+      "id": "entry-9607",
+      "glyph_id": "glyph-9607",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "郵",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "a54ce0bc6bbc2963c5acc2451e2538ac009bfc54255894661768c800f1396f5e"
+    },
+    {
+      "id": "entry-9608",
+      "glyph_id": "glyph-9608",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "棰",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "007cfe03b8e43006a2b4f8ec359ecb8b17eb4f3c09bee4f5200f3790aa12d70e"
+    },
+    {
+      "id": "entry-9609",
+      "glyph_id": "glyph-9609",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "厜",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "cd274df47a221563e21cb9c321249f1d230c99c8391a2d368869b197cca199cc"
+    },
+    {
+      "id": "entry-9610",
+      "glyph_id": "glyph-9610",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "菙",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "d628256acb595d1539c47448c0c83585eceafc653942b23fbeaf379c91cae44f"
+    },
+    {
+      "id": "entry-9611",
+      "glyph_id": "glyph-9611",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "倕",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "8c9b7dc192d148838740fc0cc9458afa4bb01385a224979b2c7c2a7519f8db98"
+    },
+    {
+      "id": "entry-9612",
+      "glyph_id": "glyph-9612",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "埵",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "c8de9b26809c185cf895c4c239151de4353b6b1d90627694b3f174f3d141850e"
+    },
+    {
+      "id": "entry-9613",
+      "glyph_id": "glyph-9613",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "娷",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "cee5096b93a6aa3211987c7f181a8c53f56ba0286b207e257ff09b9aafbb3924"
+    },
+    {
+      "id": "entry-9614",
+      "glyph_id": "glyph-9614",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "崜",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "16d027b34ff541251df61f8e2a90c55a13020a1381c7631566e6377d4a6cb3e1"
+    },
+    {
+      "id": "entry-9615",
+      "glyph_id": "glyph-9615",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "甀",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "861e45de8c27e85b0f5e0c4db14ba6c788c6ab7d416848a74b2ae994f6ee7ecd"
+    },
+    {
+      "id": "entry-9616",
+      "glyph_id": "glyph-9616",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "硾",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4e441533893a0efa94ee5da7852cf3127c866f2addd02e7af86567550a3697c1"
+    },
+    {
+      "id": "entry-9617",
+      "glyph_id": "glyph-9617",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "諈",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "e89ce9fb9bbadd063c422e9580c239b3168c3d4adfc7507e7e6f97fa003c6e34"
+    },
+    {
+      "id": "entry-9618",
+      "glyph_id": "glyph-9618",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "㩾",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "8e60ae3e6e3f6420d271dff5b078aa4e020d9495e13a8ffdbec0487cb0f0951a"
+    },
+    {
+      "id": "entry-9619",
+      "glyph_id": "glyph-9619",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "㻔",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "0a15d8c8a72bea46fc8900d673bc5bf46a9f817d6b9b62228bb1c7533169f543"
+    },
+    {
+      "id": "entry-9620",
+      "glyph_id": "glyph-9620",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "䅜",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "8c03645c76e9b9549503bf77c78542a4c145bb64c024e9a2127c3f49113c9fcc"
+    },
+    {
+      "id": "entry-9621",
+      "glyph_id": "glyph-9621",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "䍋",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "e675e868e07b59b6ddcb2ea6f814d9bcbf2c6443aa90cfa0354c392bc03beba1"
+    },
+    {
+      "id": "entry-9622",
+      "glyph_id": "glyph-9622",
+      "method": "意字",
+      "idea": "类推「垂」的简化，将「垂」部件写成数学中的垂直符号「⊥」。",
+      "original": "𡙇",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "3544310823fed6fde70ef9ef19ae4c2aeb49b5c1f4f89a7ae620c9146307b883"
     }
   ]
 }
