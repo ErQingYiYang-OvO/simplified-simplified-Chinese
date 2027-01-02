@@ -62585,11 +62585,11 @@
       "id": "entry-6259",
       "glyph_id": "glyph-6259",
       "method": "简字",
-      "idea": "将“灬”简化为一横。",
+      "idea": "将学字头的三点简化为一横，保留冖。下部保留四点底简化的一横。",
       "original": "鴬",
-      "revision": 4,
+      "revision": 5,
       "status": "用户确认",
-      "approved_svg_sha256": "b81da5ecd5ccdabbe9f05bb9b6b2c9d0fa696b880f8025781c0b4e9ead057b71"
+      "approved_svg_sha256": "44760bbe87cbfad85ccc0e3f6127e2266fa89dc2c87eb762e0ced4e6f3caea11"
     },
     {
       "id": "entry-6260",
@@ -96910,6 +96910,196 @@
       "revision": 1,
       "status": "用户确认",
       "approved_svg_sha256": "2e5d350e3d5c0d6bd1315fc7d5ad2c167e3d64f3946b15dc06b451b2692199f5"
+    },
+    {
+      "id": "entry-9692",
+      "glyph_id": "glyph-9692",
+      "method": "简字",
+      "idea": "保留人字头和点，下部类推「艮」第三稿，横钩与竖提相接，捺与竖提分开。",
+      "original": "食",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "1370a57c8b829425f6c45c501ddb72c3bfb95cc1cd2b62bad15676c2b98173fe"
+    },
+    {
+      "id": "entry-9693",
+      "glyph_id": "glyph-9693",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "学",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "02043da9a4fc54339bbe023c9fef66592e1653030c020e952e41f8e80d817c47"
+    },
+    {
+      "id": "entry-9694",
+      "glyph_id": "glyph-9694",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "觉",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "54b6b0bc75553029775c3070cd29ee36bb5c99849fd0f8f2dcd35159298cacfc"
+    },
+    {
+      "id": "entry-9695",
+      "glyph_id": "glyph-9695",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "搅",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "10f0f078eb28975021735b5f0b0901de7f21c4c3949e9243a4ab314e3d783188"
+    },
+    {
+      "id": "entry-9696",
+      "glyph_id": "glyph-9696",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "敩",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "6394ff7db6b6ce1c882d37e5971d4e764978c9fa9e47c4ab011ffbd4653dc89c"
+    },
+    {
+      "id": "entry-9697",
+      "glyph_id": "glyph-9697",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "泶",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "1589b2d249067cbcfc0e742a7cae1c58873b1e35d9c290c42a1c78f6bdb8f91e"
+    },
+    {
+      "id": "entry-9698",
+      "glyph_id": "glyph-9698",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "喾",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "7832f579bc9cd24fa3dbbf83b1e94da4103e0ea2a66b4f1327ff1fea7d5e00ee"
+    },
+    {
+      "id": "entry-9699",
+      "glyph_id": "glyph-9699",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "鲎",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "4f38bedd5fe412f1a4619d405f96935a79a67b674d88daed2bbc9e90216e733a"
+    },
+    {
+      "id": "entry-9700",
+      "glyph_id": "glyph-9700",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "鸴",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "96c70fcb8de9ea3edbb3f3a1477de7650a4354bc849f94964f51dcfc6e50c0a0"
+    },
+    {
+      "id": "entry-9701",
+      "glyph_id": "glyph-9701",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "黉",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "fd1c623747ff4bbb17136f504470ca29759fbf6e658da822e7841668064c3752"
+    },
+    {
+      "id": "entry-9702",
+      "glyph_id": "glyph-9702",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "峃",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "201c3f1e467a46f603e354c271c9c1f8397468d6ffdbc6f3a18989d73a5ddd3a"
+    },
+    {
+      "id": "entry-9703",
+      "glyph_id": "glyph-9703",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "𬒈",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "0297e70b444c8cdb7cefde1000d5642cfc66836e88048b3416efa558eeed9403"
+    },
+    {
+      "id": "entry-9704",
+      "glyph_id": "glyph-9704",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "覚",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "263dac862d9b1533a2a2333828990099665273dcf4c1048330a8f69dec00bc60"
+    },
+    {
+      "id": "entry-9705",
+      "glyph_id": "glyph-9705",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "撹",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "0914a5fbb69429cbd3216c9b882c35963df191738e0bc27875c60cf0b189a839"
+    },
+    {
+      "id": "entry-9706",
+      "glyph_id": "glyph-9706",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "栄",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "f542b5f67f96919804cd69402beafb169357086bc99e8fc5f150443274359c34"
+    },
+    {
+      "id": "entry-9707",
+      "glyph_id": "glyph-9707",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "蛍",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "266a4060b5f61d0b2680f17313165aa571dd388395a2fffcb3ef2303d49fbdf1"
+    },
+    {
+      "id": "entry-9708",
+      "glyph_id": "glyph-9708",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "営",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "9c860ab823a05e0b919591fa044198bffc39011397733f113ac1c9d2b32aa668"
+    },
+    {
+      "id": "entry-9709",
+      "glyph_id": "glyph-9709",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "労",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "cdc1808cc380531a688d6f3f4deaf732949d5de60f748de5d1f0a3e158f48c52"
+    },
+    {
+      "id": "entry-9710",
+      "glyph_id": "glyph-9710",
+      "method": "简字",
+      "idea": "将学字头的三点简化为一横，保留冖。",
+      "original": "𢭐",
+      "revision": 1,
+      "status": "用户确认",
+      "approved_svg_sha256": "37b1e486bb768ddcd85e7dd7ef0363b6f8f870ca8a084420d9a7deebc0dbf3e8"
     }
   ]
 }
